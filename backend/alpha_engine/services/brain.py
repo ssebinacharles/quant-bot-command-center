@@ -141,7 +141,7 @@ class MarketBrainService:
         {{
             "action": "BUY" or "SELL" or "HOLD",
             "confidence_score": integer between 0 and 100,
-            "reasoning": "A concise, technical, 1-sentence trade thesis."
+            "reasoning": "A concise, technical trade thesis under 20 words."
         }}
         """
 
@@ -157,8 +157,9 @@ class MarketBrainService:
                         "content": prompt,
                     }
                 ],
-                model="mixtral-8x7b-32768", # Ultra-fast model for latency-sensitive trade loops
+                model="llama-3.3-70b-versatile", # Ultra-fast model for latency-sensitive trade loops
                 temperature=0.1, # Keep logic deterministic
+                max_tokens=300,  # <--- ADD THIS to guarantee room for full JSON completion
                 response_format={"type": "json_object"}
             )
             

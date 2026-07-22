@@ -9,7 +9,7 @@ class QuantEngineIntegrationTests(TestCase):
         self.client = Client()
         
         # ⚠️ UPDATE THIS URL TO YOUR EXACT ROUTER PATH (e.g., "/api/trade/" or "/trade/")
-        self.url = "/engine/execute/"  
+        self.url = "/api/alpha/evaluate/"
         
         # Flush tables to isolate test states
         TradeMemory.objects.all().delete()

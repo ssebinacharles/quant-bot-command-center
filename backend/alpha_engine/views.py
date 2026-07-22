@@ -24,14 +24,34 @@ logger = logging.getLogger(__name__)
 def evaluate_market_view(request):
     """
     HTTP POST Endpoint: Receives live MT5 market telemetry from mt5_bridge.py
-    and returns the AI's execution decision.
+    and returns the AI's execution decision via MarketBrainService.
     """
     market_payload = request.data
     if not market_payload:
         return Response({"error": "Missing market telemetry payload."}, status=status.HTTP_400_BAD_REQUEST)
 
-    # Directly execute the evaluation logic for immediate low-latency response back to MT5
-    decision = evaluate_live_market(market_payload)
+    # Extract symbol and matrix payload
+    symbol = market_payload.get("symbol", "XAUUSD")
+    matrix = market_payload.get("normalized_matrix", [])
+
+    # Guard against index errors on empty or short matrices
+    has_matrix = bool(matrix and len(matrix) > 0 and len(matrix[0]) > 0)
+    
+    current_price = matrix[0][0] if has_matrix else 2350.5
+    rsi_14 = matrix[0][1] if (has_matrix and len(matrix[0]) > 1) else 50.0
+    atr_14 = matrix[0][2] if (has_matrix and len(matrix[0]) > 2) else 1.5
+
+    market_data = {
+        "symbol": symbol,
+        "current_price": current_price,
+        "rsi_14": rsi_14,
+        "atr_14": atr_14,
+    }
+
+    # Pass directly to your Quant Decision Pipeline
+    brain = MarketBrainService()
+    decision = brain.analyze_market_and_positions(market_data, active_positions=[])
+
     return Response(decision, status=status.HTTP_200_OK)
 
 
