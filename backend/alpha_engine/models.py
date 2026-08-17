@@ -39,7 +39,59 @@ class MarketState(models.Model):
     def __str__(self):
         return f"{self.symbol} @ {self.current_price} | Regime: {self.market_regime}"
 
+class MarketFeatureStore(models.Model):
+    """Stores the exact state of all technicals and market conditions at a specific timestamp."""
+    symbol = models.CharField(max_length=20, db_index=True)
+    timestamp = models.DateTimeField(db_index=True)
+    
+    # Store all indicators as a single JSON object. 
+    # This is critical for easily extracting training data for XGBoost later.
+    features = models.JSONField() 
+    
+    # Pre-calculated regime for fast querying
+    market_regime = models.CharField(max_length=50, null=True, blank=True)
 
+    class Meta:
+        ordering = ['-timestamp']
+
+    def __str__(self):
+        return f"{self.symbol} Features @ {self.timestamp}"
+    
+class TradeLog(models.Model):
+    """The immutable ledger of all executions and their outcomes."""
+    ticket = models.IntegerField(unique=True)
+    symbol = models.CharField(max_length=20)
+    order_type = models.CharField(max_length=10)
+    status = models.CharField(max_length=20, default="OPEN")
+    
+    # Link the trade to the exact market state that triggered it
+    feature_snapshot = models.ForeignKey(MarketFeatureStore, on_delete=models.SET_NULL, null=True)
+    
+    # Engine Metadata
+    quant_score = models.IntegerField(null=True, blank=True)
+    groq_confidence = models.FloatField(null=True, blank=True)
+    groq_reasoning = models.TextField(null=True, blank=True)
+    
+    # Financials
+    lot_size = models.FloatField()
+    entry_price = models.FloatField()
+    exit_price = models.FloatField(null=True, blank=True)
+    stop_loss = models.FloatField()
+    take_profit = models.FloatField()
+    pnl = models.FloatField(null=True, blank=True)
+    
+    # Research Metrics (Calculated post-trade by the Reconciler)
+    r_multiple = models.FloatField(null=True, blank=True)
+    mae = models.FloatField(null=True, blank=True) 
+    mfe = models.FloatField(null=True, blank=True) 
+    duration_seconds = models.IntegerField(null=True, blank=True)
+    
+    created_at = models.DateTimeField(auto_now_add=True)
+    closed_at = models.DateTimeField(null=True, blank=True)
+
+    def __str__(self):
+        return f"#{self.ticket} {self.symbol} {self.order_type} | PnL: {self.pnl}"
+    
 # =====================================================================
 # 2. THE QUANT PORTFOLIO LEDGER (Unified Trade Memory)
 # =====================================================================
@@ -112,3 +164,14 @@ class TradeMemory(models.Model):
 
     def __str__(self):
         return f"Ticket {self.ticket_id or 'PENDING'} | {self.action} {self.symbol} | {self.status}"
+    
+class BotState(models.Model):
+    """
+    A single-row database table that acts as the master kill switch 
+    for the trading engine. Controlled by the React frontend.
+    """
+    is_active = models.BooleanField(default=False)
+    updated_at = models.DateTimeField(auto_now=True)
+
+    def __str__(self):
+        return f"Bot Active Status: {self.is_active}"

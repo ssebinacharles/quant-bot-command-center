@@ -7,8 +7,10 @@ from rest_framework.decorators import action, api_view
 from rest_framework.permissions import IsAuthenticated, AllowAny
 from rest_framework.authentication import TokenAuthentication
 
-from .models import MarketState, TradeMemory
-from .serializers import MarketStateSerializer, TradeMemorySerializer
+# Combined and cleaned up imports
+from .models import TradeLog, BotState, MarketState, TradeMemory
+from .serializers import TradeLogSerializer, BotStateSerializer, MarketStateSerializer, TradeMemorySerializer
+
 from .services.brain import MarketBrainService
 from .services.risk import RiskManagerService
 from .services.analytics import PerformanceAnalyticsService
@@ -18,6 +20,38 @@ from .services.probability import ProbabilityEngine
 from .tasks import evaluate_live_market, record_executed_trade
 
 logger = logging.getLogger(__name__)
+
+
+# =====================================================================
+# FUNCTION-BASED VIEWS (FBVs)
+# =====================================================================
+
+@api_view(['GET'])
+def get_recent_trades(request):
+    """Fetches the 50 most recent trades for the dashboard."""
+    # Assuming your TradeLog model has an 'id' or timestamp field to order by
+    trades = TradeLog.objects.all().order_by('-id')[:50] 
+    serializer = TradeLogSerializer(trades, many=True)
+    return Response(serializer.data)
+
+
+@api_view(['GET', 'POST'])
+def bot_control(request):
+    """Gets the current bot state, or updates it if a POST request is sent."""
+    # We only ever need one BotState row (id=1) to act as our master toggle
+    state, created = BotState.objects.get_or_create(id=1)
+    
+    if request.method == 'POST':
+        is_active = request.data.get('is_active')
+        if is_active is not None:
+            state.is_active = is_active
+            state.save()
+            return Response({'status': 'updated', 'is_active': state.is_active})
+        return Response({'error': 'Invalid data provided'}, status=status.HTTP_400_BAD_REQUEST)
+        
+    # If it's a GET request, just return the current state
+    serializer = BotStateSerializer(state)
+    return Response(serializer.data)
 
 
 @api_view(['POST'])
@@ -120,6 +154,16 @@ class TradeExecutionView(APIView):
     permission_classes = [AllowAny]  # Sandbox testing mode
 
     def post(self, request):
+        # =============================================================
+        # 0. MASTER KILL SWITCH CHECK
+        # =============================================================
+        bot_state, _ = BotState.objects.get_or_create(id=1)
+        if not bot_state.is_active:
+            return Response({
+                "action": "HOLD",
+                "reasoning": "System paused: Master bot control switch is turned OFF."
+            }, status=status.HTTP_200_OK)
+
         telemetry = request.data
         
         # -------------------------------------------------------------

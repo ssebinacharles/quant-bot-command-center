@@ -70,9 +70,13 @@ WSGI_APPLICATION = "core.wsgi.application"
 
 # Database
 DATABASES = {
-    "default": {
-        "ENGINE": "django.db.backends.sqlite3",
-        "NAME": BASE_DIR / "db.sqlite3",
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'quant_db',
+        'USER': 'postgres',
+        'PASSWORD': 'Lynnet@1',
+        'HOST': 'localhost', # Or your Neon serverless host if deploying to the cloud
+        'PORT': '5432',
     }
 }
 
