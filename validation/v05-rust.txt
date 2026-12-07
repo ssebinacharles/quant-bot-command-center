@@ -1,0 +1,70 @@
+   Compiling snail-core v0.5.0 (/workspace/scratch/a52134dc4fe9/build/snail-ai/rust-backend/crates/snail-core)
+   Compiling snail-api v0.5.0 (/workspace/scratch/a52134dc4fe9/build/snail-ai/rust-backend/apps/snail-api)
+   Compiling snail-backtest v0.5.0 (/workspace/scratch/a52134dc4fe9/build/snail-ai/rust-backend/apps/snail-backtest)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 7.57s
+     Running unittests src/main.rs (target/debug/deps/snail_api-aa7a0eb741449f1f)
+
+running 14 tests
+test paper::tests::bad_gap_worsens_fill ... ok
+test paper::tests::both_stop_and_target_hit_means_stop ... ok
+test paper::tests::active_trade_with_missing_bar_halts_paper_engine ... ok
+test paper::tests::sell_stop_uses_ask_not_bid ... ok
+test telemetry::tests::inverted_quote_never_reaches_paper_engine ... ok
+test telemetry::tests::timestamped_quote_rejects_stale_and_future_data ... ok
+test paper::forward_tests::forward_stop_uses_next_received_bid_and_actual_worse_gap ... ok
+test paper::tests::next_bar_paper_fill_then_stop_first ... ok
+test paper::forward_tests::stale_broker_snapshot_rejects_forward_entry ... ok
+test paper::forward_tests::costs_and_latency_are_shared_and_cash_reconciles ... ok
+test handlers::transactional_ingestion_tests::audit_failure_rolls_back_new_candle ... ok
+test paper::gap_guard_tests::major_gap_halts_new_paper_entries_but_allows_quote_evaluation ... ok
+test paper::forward_tests::forward_fill_uses_quote_not_historical_bar_open ... ok
+test handlers::transactional_ingestion_tests::candle_and_audit_are_one_transaction ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.27s
+
+     Running unittests src/bin_hash_password.rs (target/debug/deps/snail_hash_password-7db67b2aa148edba)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/deps/snail_backtest-3a313906180ad18c)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/snail_core-ac5acadf55cb9fb6)
+
+running 22 tests
+test backtest::tests::quote_latency_cannot_masquerade_as_ohlc_accuracy ... ok
+test backtest::tests::floating_loss_counts_before_close ... ok
+test backtest::tests::future_mark_cannot_size_portfolio ... ok
+test backtest::tests::refuses_duplicate_and_unknown_cost_data ... ok
+test execution::tests::opening_target_precedes_later_low ... ok
+test execution::tests::commission_is_in_the_risk_budget ... ok
+test feed::tests::admits_new_and_idempotent_retries ... ok
+test feed::tests::only_recovers_missing_bars_after_last_frozen_audit ... ok
+test feed::tests::refuses_invalid_policy_and_bad_ohlc ... ok
+test feed::tests::rejects_future_unclosed_and_stale ... ok
+test feed::tests::rejects_out_of_order_even_if_recent ... ok
+test feed::tests::late_identical_retry_can_be_checked_against_frozen_history ... ok
+test market::tests::bad_candle_is_rejected ... ok
+test indicators::tests::flat_prices_are_neutral_and_stable ... ok
+test risk::tests::ten_dollars_rejects_min_lot_instead_of_forcing_it ... ok
+test risk::tests::approved_risk_stays_within_budget ... ok
+test risk::tests::unknown_broker_snapshot_rejects ... ok
+test indicators::tests::missing_bar_causes_hold_by_missing_features ... ok
+test risk::tests::wrong_sided_stop_rejects ... ok
+test strategy::tests::no_candles_means_hold ... ok
+test execution::tests::cash_loss_is_never_clipped_and_spread_paid_once ... ok
+test strategy::tests::invalid_rules_fail_closed ... ok
+
+test result: ok. 22 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests snail_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

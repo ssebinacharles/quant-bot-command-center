@@ -1,0 +1,102 @@
+[
+  {
+    "file": "rust-backend/apps/snail-api/src/autonomy.rs",
+    "byte_identical": true,
+    "sha256": "5d300e004bcef1fd7dbd36deee68130e72221a46dd118ec0ab1e2574a6124e18"
+  },
+  {
+    "file": "rust-backend/apps/snail-api/src/supervisor.rs",
+    "byte_identical": true,
+    "sha256": "8e8a97aeb4731ec0c71f75b34800c97adabbe02b2c630d3cea78845d5e4d3e4b"
+  },
+  {
+    "file": "rust-backend/apps/snail-api/src/broker.rs",
+    "byte_identical": true,
+    "sha256": "cad67b5e12f318c66ac6c9fc8cfb626f715778caafe4ebda8d22163d944ab0d9"
+  },
+  {
+    "file": "rust-backend/apps/snail-api/src/paper.rs",
+    "byte_identical": true,
+    "sha256": "ea9899c8a64d5c6024a80aa46bbaa691c821dae86c0b787ca2a4d742dd334eb0"
+  },
+  {
+    "file": "rust-backend/apps/snail-api/src/auth.rs",
+    "byte_identical": true,
+    "sha256": "0036036812a4493bbe3ea486ed7d9a24726ee852223477b939d60b20e30709ff"
+  },
+  {
+    "file": "rust-backend/apps/snail-api/src/telemetry.rs",
+    "byte_identical": true,
+    "sha256": "d2084a7e481dbfce4b5977ae09a864a2d33a53d040be1a3aeced07d9169292a0"
+  },
+  {
+    "file": "rust-backend/apps/snail-api/src/operations.rs",
+    "byte_identical": true,
+    "sha256": "cf264a370eef80e365540c38e1fdbbfe8e389f5ce0f3e478f936db08e6f45997"
+  },
+  {
+    "file": "rust-backend/apps/snail-api/src/research_jobs.rs",
+    "byte_identical": true,
+    "sha256": "a5878bd0f96709256234eca6dfe2db8da2f8cd5d815798f79cab8fdad0260f00"
+  },
+  {
+    "file": "rust-backend/apps/snail-api/src/ai.rs",
+    "byte_identical": true,
+    "sha256": "2e7facc0a905bcb39f77ec944817ba10a7266265ee3d4fcf18ce45d11726860d"
+  },
+  {
+    "file": "rust-backend/crates/snail-core/src/risk.rs",
+    "byte_identical": true,
+    "sha256": "6af3ef1f77fdba6e5dd0701a8388e0460162312beaae3a9b82f8853460236001"
+  },
+  {
+    "file": "rust-backend/crates/snail-core/src/execution.rs",
+    "byte_identical": true,
+    "sha256": "d3724ec95ec8dc5c0282ef40459be879a2a0334e9123b7dbebb366f5fae07aa4"
+  },
+  {
+    "file": "rust-backend/crates/snail-core/src/feed.rs",
+    "byte_identical": true,
+    "sha256": "adfa17bc1e614aceec937b1b26078056a4fa7624119262a267c836219cfa743e"
+  },
+  {
+    "file": "rust-backend/crates/snail-core/src/orders.rs",
+    "byte_identical": true,
+    "sha256": "56c00173dfa4020f29bd095e910beedc25874ecfe9834f574aa5ea920d0004cc"
+  },
+  {
+    "file": "rust-backend/crates/snail-core/src/strategy.rs",
+    "byte_identical": true,
+    "sha256": "6d13f4dc176bd491ccfb17648767fa5eedaa8ae6fec22c97563a11f337d2656e"
+  },
+  {
+    "file": "rust-backend/crates/snail-core/src/backtest.rs",
+    "byte_identical": true,
+    "sha256": "1da1735e25f70347701a9e42c91983e3110ad36d4778944e65271609b36dd9ad"
+  },
+  {
+    "file": "rust-backend/crates/snail-core/src/research.rs",
+    "byte_identical": true,
+    "sha256": "b3c2eee4c9808f38fa12b40cb4ed8c001f622fd42e4c71742287e37977c08f84"
+  },
+  {
+    "file": "rust-backend/crates/snail-core/src/causality.rs",
+    "byte_identical": true,
+    "sha256": "e492ab1622c0c925acea9dd5b5a4a432ddf418d23cae50adfbf5deb7c1d33758"
+  },
+  {
+    "file": "rust-backend/crates/snail-core/src/indicators.rs",
+    "byte_identical": true,
+    "sha256": "2b4c74b6397dc96913208af1e871de31d08aa18b6eda899133e1841fc69d3dfc"
+  },
+  {
+    "file": "rust-backend/crates/snail-core/src/multidata.rs",
+    "byte_identical": true,
+    "sha256": "9b506ca45630274dc4f3c6bc97f7db103455ffce932a955ae24b8f835e6bf701"
+  },
+  {
+    "file": "broker-adapter/mt5_demo.py",
+    "byte_identical": true,
+    "sha256": "4491a1348d28ae6a4082ea57a9d819fd934c63e5190f43ccd0c340d6690e2fe5"
+  }
+]

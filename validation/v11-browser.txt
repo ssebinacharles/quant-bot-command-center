@@ -1,0 +1,8 @@
+Browser acceptance: UNVERIFIED / ENVIRONMENT BLOCKED
+
+A disposable synthetic API/UI fixture was prepared for desktop and mobile interaction checks.
+The local Chromium process could not start because socket creation was denied by the execution environment.
+The cloud browser could not reach the local fixture (connection refused).
+No browser interaction, screenshot, responsive-layout or rendering pass is claimed.
+Frontend ESLint and production build passed separately; compiled HTTP workflows passed separately.
+Actual browser acceptance must be performed in the target environment.

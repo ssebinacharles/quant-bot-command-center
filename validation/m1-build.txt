@@ -1,0 +1,3 @@
+   Compiling snail-api v1.2.0 (/workspace/work/snail-ai/current/rust-backend/apps/snail-api)
+   Compiling snail-backtest v1.2.0 (/workspace/work/snail-ai/current/rust-backend/apps/snail-backtest)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 19.04s

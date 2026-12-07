@@ -1,0 +1,17 @@
+[package]
+name = "snail-backtest"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+snail-core = { path = "../../crates/snail-core" }
+serde.workspace = true
+serde_json.workspace = true
+
+sha2 = "0.10"
+hex = "0.4"
+
+[[bin]]
+name = "snail-research"
+path = "src/research_main.rs"

@@ -1,0 +1,155 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 892B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/rust:1.99.1-bookworm
+#2 ...
+
+#3 [internal] load metadata for docker.io/library/debian:bookworm-slim
+#3 DONE 1.9s
+
+#2 [internal] load metadata for docker.io/library/rust:1.99.1-bookworm
+#2 DONE 2.5s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 155B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 557.77kB 0.9s done
+#5 DONE 1.0s
+
+#6 [stage-1 1/4] FROM docker.io/library/debian:bookworm-slim@sha256:734a72b3d6142a71993b4bc580ca01d8ca687f77a2c422d96a961d3376b179bc
+#6 resolve docker.io/library/debian:bookworm-slim@sha256:734a72b3d6142a71993b4bc580ca01d8ca687f77a2c422d96a961d3376b179bc 0.1s done
+#6 sha256:734a72b3d6142a71993b4bc580ca01d8ca687f77a2c422d96a961d3376b179bc 5.65kB / 5.65kB done
+#6 sha256:c67e92c8099ba22853ab4cfda7cfb494d253d6012ca82dee98ba8976772af018 1.02kB / 1.02kB done
+#6 sha256:43f84a0b210f98845ef003912981774c95efe439eaa4b1cb62cf803fd46fc82a 453B / 453B done
+#6 sha256:dd051e1b8c92ff101fa3071ab97ea4924885942f15644e01c3dc095764e863e3 0B / 28.25MB 2.6s
+#6 sha256:dd051e1b8c92ff101fa3071ab97ea4924885942f15644e01c3dc095764e863e3 5.24MB / 28.25MB 3.3s
+#6 sha256:dd051e1b8c92ff101fa3071ab97ea4924885942f15644e01c3dc095764e863e3 11.53MB / 28.25MB 3.4s
+#6 sha256:dd051e1b8c92ff101fa3071ab97ea4924885942f15644e01c3dc095764e863e3 14.68MB / 28.25MB 3.5s
+#6 sha256:dd051e1b8c92ff101fa3071ab97ea4924885942f15644e01c3dc095764e863e3 20.97MB / 28.25MB 3.7s
+#6 sha256:dd051e1b8c92ff101fa3071ab97ea4924885942f15644e01c3dc095764e863e3 24.12MB / 28.25MB 3.8s
+#6 sha256:dd051e1b8c92ff101fa3071ab97ea4924885942f15644e01c3dc095764e863e3 27.26MB / 28.25MB 3.9s
+#6 sha256:dd051e1b8c92ff101fa3071ab97ea4924885942f15644e01c3dc095764e863e3 28.25MB / 28.25MB 3.9s done
+#6 extracting sha256:dd051e1b8c92ff101fa3071ab97ea4924885942f15644e01c3dc095764e863e3 0.2s
+#6 ...
+
+#7 [builder 1/6] FROM docker.io/library/rust:1.99.1-bookworm@sha256:e6f2cff35d0f309acf8433b4f05878ed77092602c5065cc81801177da0bb3a9c
+#7 resolve docker.io/library/rust:1.99.1-bookworm@sha256:e6f2cff35d0f309acf8433b4f05878ed77092602c5065cc81801177da0bb3a9c 0.1s done
+#7 sha256:e6f2cff35d0f309acf8433b4f05878ed77092602c5065cc81801177da0bb3a9c 6.48kB / 6.48kB done
+#7 sha256:4715c3ad743951a3cea90e8b432f2a17e0ef5f3f3c3abf75108879e783b396f0 1.94kB / 1.94kB done
+#7 sha256:527305910196eafb3720343101dcf3ff7c788f350dd132a5c6b9daa1f65729bd 4.55kB / 4.55kB done
+#7 sha256:69245854ad5855991d16224f6abf55855d2d73922785206adea9c5c5988434a0 48.53MB / 48.53MB 5.0s done
+#7 sha256:338554e9113fa6731ba588cb8f45e85b3e3fe7ada531ee7d7b0bc9291d616727 23.87MB / 23.87MB 4.8s done
+#7 sha256:d6c30932f8d3f5798b438cce12cdf6cebb1717b52f51e22ff010b4d86667031d 59.77MB / 64.43MB 6.7s
+#7 sha256:9bab93d346cda15207e5a5000093cee7256ec1092fb689ec3d2997faf31b9a16 29.36MB / 211.83MB 6.7s
+#7 sha256:197527a0befa9c2f78706cf912319f641d33cfc011bd35c5041d98ea2e27c87d 23.07MB / 221.91MB 6.7s
+#7 extracting sha256:69245854ad5855991d16224f6abf55855d2d73922785206adea9c5c5988434a0 1.3s
+#7 sha256:d6c30932f8d3f5798b438cce12cdf6cebb1717b52f51e22ff010b4d86667031d 64.43MB / 64.43MB 6.9s done
+#7 sha256:9bab93d346cda15207e5a5000093cee7256ec1092fb689ec3d2997faf31b9a16 42.99MB / 211.83MB 7.3s
+#7 sha256:197527a0befa9c2f78706cf912319f641d33cfc011bd35c5041d98ea2e27c87d 35.65MB / 221.91MB 7.3s
+#7 sha256:9bab93d346cda15207e5a5000093cee7256ec1092fb689ec3d2997faf31b9a16 57.67MB / 211.83MB 8.0s
+#7 sha256:197527a0befa9c2f78706cf912319f641d33cfc011bd35c5041d98ea2e27c87d 50.33MB / 221.91MB 8.0s
+#7 sha256:9bab93d346cda15207e5a5000093cee7256ec1092fb689ec3d2997faf31b9a16 70.25MB / 211.83MB 8.6s
+#7 sha256:197527a0befa9c2f78706cf912319f641d33cfc011bd35c5041d98ea2e27c87d 61.87MB / 221.91MB 8.6s
+#7 sha256:9bab93d346cda15207e5a5000093cee7256ec1092fb689ec3d2997faf31b9a16 82.84MB / 211.83MB 9.2s
+#7 sha256:197527a0befa9c2f78706cf912319f641d33cfc011bd35c5041d98ea2e27c87d 75.50MB / 221.91MB 9.2s
+#7 sha256:197527a0befa9c2f78706cf912319f641d33cfc011bd35c5041d98ea2e27c87d 87.03MB / 221.91MB 9.8s
+#7 sha256:9bab93d346cda15207e5a5000093cee7256ec1092fb689ec3d2997faf31b9a16 94.37MB / 211.83MB 10.0s
+#7 sha256:197527a0befa9c2f78706cf912319f641d33cfc011bd35c5041d98ea2e27c87d 100.66MB / 221.91MB 10.5s
+#7 sha256:9bab93d346cda15207e5a5000093cee7256ec1092fb689ec3d2997faf31b9a16 106.95MB / 211.83MB 10.6s
+#7 ...
+
+#6 [stage-1 1/4] FROM docker.io/library/debian:bookworm-slim@sha256:734a72b3d6142a71993b4bc580ca01d8ca687f77a2c422d96a961d3376b179bc
+#6 extracting sha256:dd051e1b8c92ff101fa3071ab97ea4924885942f15644e01c3dc095764e863e3 6.6s done
+#6 DONE 10.9s
+
+#7 [builder 1/6] FROM docker.io/library/rust:1.99.1-bookworm@sha256:e6f2cff35d0f309acf8433b4f05878ed77092602c5065cc81801177da0bb3a9c
+#7 ...
+
+#8 [stage-1 2/4] RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates && rm -rf /var/lib/apt/lists/* &&     groupadd -r snail && useradd -r -g snail -m snail && mkdir -p /var/lib/snail && chown snail:snail /var/lib/snail
+#8 1.142 Get:1 http://deb.debian.org/debian bookworm InRelease [151 kB]
+#8 1.278 Get:2 http://deb.debian.org/debian bookworm-updates InRelease [55.4 kB]
+#8 1.326 Get:3 http://deb.debian.org/debian-security bookworm-security InRelease [34.8 kB]
+#8 1.456 Get:4 http://deb.debian.org/debian bookworm/main amd64 Packages [8790 kB]
+#8 1.921 Get:5 http://deb.debian.org/debian bookworm-updates/main amd64 Packages [6924 B]
+#8 2.025 Get:6 http://deb.debian.org/debian-security bookworm-security/main amd64 Packages [368 kB]
+#8 3.554 Fetched 9407 kB in 3s (3753 kB/s)
+#8 3.554 Reading package lists...
+#8 5.127 Reading package lists...
+#8 ...
+
+#7 [builder 1/6] FROM docker.io/library/rust:1.99.1-bookworm@sha256:e6f2cff35d0f309acf8433b4f05878ed77092602c5065cc81801177da0bb3a9c
+#7 sha256:9bab93d346cda15207e5a5000093cee7256ec1092fb689ec3d2997faf31b9a16 211.83MB / 211.83MB 15.5s done
+#7 sha256:197527a0befa9c2f78706cf912319f641d33cfc011bd35c5041d98ea2e27c87d 217.06MB / 221.91MB 16.2s
+#7 extracting sha256:69245854ad5855991d16224f6abf55855d2d73922785206adea9c5c5988434a0 9.9s done
+#7 extracting sha256:338554e9113fa6731ba588cb8f45e85b3e3fe7ada531ee7d7b0bc9291d616727
+#7 sha256:197527a0befa9c2f78706cf912319f641d33cfc011bd35c5041d98ea2e27c87d 221.91MB / 221.91MB 16.4s done
+#7 ...
+
+#8 [stage-1 2/4] RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates && rm -rf /var/lib/apt/lists/* &&     groupadd -r snail && useradd -r -g snail -m snail && mkdir -p /var/lib/snail && chown snail:snail /var/lib/snail
+#8 5.127 Reading package lists...
+#8 6.359 Building dependency tree...
+#8 6.761 Reading state information...
+#8 7.053 The following additional packages will be installed:
+#8 7.056   libssl3 openssl
+#8 7.082 The following NEW packages will be installed:
+#8 7.119   ca-certificates libssl3 openssl
+#8 7.222 0 upgraded, 3 newly installed, 0 to remove and 0 not upgraded.
+#8 7.222 Need to get 3643 kB of archives.
+#8 7.222 After this operation, 8955 kB of additional disk space will be used.
+#8 7.222 Get:1 http://deb.debian.org/debian-security bookworm-security/main amd64 libssl3 amd64 3.0.22-1~deb12u2 [2040 kB]
+#8 7.334 Get:2 http://deb.debian.org/debian-security bookworm-security/main amd64 openssl amd64 3.0.22-1~deb12u2 [1442 kB]
+#8 7.392 Get:3 http://deb.debian.org/debian-security bookworm-security/main amd64 ca-certificates all 20250419~deb12u2 [161 kB]
+#8 7.669 debconf: delaying package configuration, since apt-utils is not installed
+#8 7.758 Fetched 3643 kB in 0s (14.1 MB/s)
+#8 7.779 Selecting previously unselected package libssl3:amd64.
+#8 7.779 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 6096 files and directories currently installed.)
+#8 7.820 Preparing to unpack .../libssl3_3.0.22-1~deb12u2_amd64.deb ...
+#8 7.823 Unpacking libssl3:amd64 (3.0.22-1~deb12u2) ...
+#8 8.150 Selecting previously unselected package openssl.
+#8 8.150 Preparing to unpack .../openssl_3.0.22-1~deb12u2_amd64.deb ...
+#8 8.151 Unpacking openssl (3.0.22-1~deb12u2) ...
+#8 8.451 Selecting previously unselected package ca-certificates.
+#8 8.454 Preparing to unpack .../ca-certificates_20250419~deb12u2_all.deb ...
+#8 8.458 Unpacking ca-certificates (20250419~deb12u2) ...
+#8 8.560 Setting up libssl3:amd64 (3.0.22-1~deb12u2) ...
+#8 8.567 Setting up openssl (3.0.22-1~deb12u2) ...
+#8 8.573 Setting up ca-certificates (20250419~deb12u2) ...
+#8 8.754 debconf: unable to initialize frontend: Dialog
+#8 8.754 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#8 8.754 debconf: falling back to frontend: Readline
+#8 8.754 debconf: unable to initialize frontend: Readline
+#8 8.754 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC contains: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.36.0 /usr/local/share/perl/5.36.0 /usr/lib/x86_64-linux-gnu/perl5/5.36 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.36 /usr/share/perl/5.36 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 7.)
+#8 8.754 debconf: falling back to frontend: Teletype
+#8 10.13 Updating certificates in /etc/ssl/certs...
+#8 11.95 148 added, 0 removed; done.
+#8 11.97 Processing triggers for libc-bin (2.36-9+deb12u14) ...
+#8 11.97 Processing triggers for ca-certificates (20250419~deb12u2) ...
+#8 12.02 Updating certificates in /etc/ssl/certs...
+#8 13.22 0 added, 0 removed; done.
+#8 13.22 Running hooks in /etc/ca-certificates/update.d...
+#8 13.22 done.
+#8 DONE 13.3s
+
+#7 [builder 1/6] FROM docker.io/library/rust:1.99.1-bookworm@sha256:e6f2cff35d0f309acf8433b4f05878ed77092602c5065cc81801177da0bb3a9c
+#7 extracting sha256:338554e9113fa6731ba588cb8f45e85b3e3fe7ada531ee7d7b0bc9291d616727 1.5s done
+#7 extracting sha256:d6c30932f8d3f5798b438cce12cdf6cebb1717b52f51e22ff010b4d86667031d 5.1s
+#7 extracting sha256:d6c30932f8d3f5798b438cce12cdf6cebb1717b52f51e22ff010b4d86667031d 6.2s done
+#7 extracting sha256:9bab93d346cda15207e5a5000093cee7256ec1092fb689ec3d2997faf31b9a16
+#7 extracting sha256:9bab93d346cda15207e5a5000093cee7256ec1092fb689ec3d2997faf31b9a16 5.1s
+#7 extracting sha256:9bab93d346cda15207e5a5000093cee7256ec1092fb689ec3d2997faf31b9a16 7.3s done
+#7 ERROR: failed to register layer: mkdirat usr/include/linux/cifs: no space left on device
+------
+ > [builder 1/6] FROM docker.io/library/rust:1.99.1-bookworm@sha256:e6f2cff35d0f309acf8433b4f05878ed77092602c5065cc81801177da0bb3a9c:
+------
+Dockerfile:1
+--------------------
+   1 | >>> FROM rust:1.99.1-bookworm AS builder
+   2 |     WORKDIR /src/rust-backend
+   3 |     COPY rust-backend/ .
+--------------------
+ERROR: failed to build: failed to solve: failed to register layer: mkdirat usr/include/linux/cifs: no space left on device

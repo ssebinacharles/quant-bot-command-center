@@ -1,0 +1,4 @@
+# v0.7 — research evidence
+Locally computed durable jobs, chronological walk-forward candidate selection, final untouched holdout, forced boundary liquidation, cost stress and deterministic UTC exit-day cluster bootstrap. Minimum samples and positive stressed net results are required. Synthetic data never qualifies. Job input and source fingerprints are recorded; imported results cannot activate a strategy. Current qualifying evidence, matching specs, a risk mandate, review reason and a flat paused paper ledger are required for activation, which remains paused. No report authorizes live trades.
+
+Use `snail-research bars.ndjson plan.json report.json` or POST `{bars,plan}` to `/api/alpha/research/jobs/`. Dataset provenance is operator reported; hashes do not authenticate prices or remove repeated-experiment bias.

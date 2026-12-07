@@ -1,0 +1,28 @@
+services:
+  api:
+    build:
+      context: ..
+      dockerfile: rust-backend/Dockerfile
+    env_file:
+      - ../rust-backend/.env
+    environment:
+      SNAIL_LISTEN: 0.0.0.0:3000
+      DATABASE_URL: sqlite:///var/lib/snail/snail.db
+    volumes:
+      - snail-data:/var/lib/snail
+    restart: unless-stopped
+    networks: [internal]
+  frontend:
+    build:
+      context: ../frontend
+      dockerfile: Dockerfile
+    depends_on: [api]
+    ports:
+      - "127.0.0.1:8080:8080"
+    restart: unless-stopped
+    networks: [internal]
+networks:
+  internal:
+    driver: bridge
+volumes:
+  snail-data:

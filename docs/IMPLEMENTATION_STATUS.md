@@ -1,0 +1,44 @@
+# Implementation status
+
+Scope: the user-supplied `MASTER_ENGINEERING_DIRECTIVE.md`, audited against the uploaded v1.1.0 source and updated through v1.2.0 on 13 November 2026. Historical release notes are historical claims, not evidence for this working tree. `SOURCE_INVENTORY.json` records every baseline file, hash and source declaration. Baseline commit: `a4d194b`.
+
+## Source-grounded current inventory
+
+| Target capability | Current classification | Source evidence and practical limits |
+|---|---|---|
+| Canonical Rust workspace | IMPLEMENTED AND VERIFIED | `rust-backend/Cargo.toml`: `snail-core`, `snail-api`, `snail-backtest`; v1.2.0 workspace, locked dependencies and Rust 1.99.1. Fresh tests, lint and builds pass. |
+| Native multi-market / six-timeframe ingestion | PARTIALLY IMPLEMENTED | `snail-core/src/multidata.rs`, API `intelligence.rs`, migrations 0012–0013, `market-sync/mt5_history.py`. Up to 16 configured markets, immutable observations, declared UTC calendars, bounded validated recovery and persistent per-purpose backoff are locally verified. Actual MT5/calendar acceptance, archival/growth monitoring and full provider/instrument contracts remain incomplete. |
+| Instrument specifications | PARTIALLY IMPLEMENTED | Native-data contract has aliases, point size, frames/calendar. Execution `risk::SymbolSpec` and broker telemetry have tick/value/volume/margin. No unified full asset-class/currency/fee/venue contract. |
+| Feature calculation and readiness | PARTIALLY IMPLEMENTED | `intelligence::features/evaluate`: feature-specific readiness and versions; EMA5/15/20/50/100/200 and slopes/separation, Wilder RSI/ATR/ADX, ROC/volatility, channels, confirmed high/low pivots/times, swing sequences, wick/rejection measures, tick activity and spread. M1 local acceptance verified; the full target MACD/divergence/session/cross-market/microstructure feature set remains pending. |
+| Unified multi-timeframe intelligence | IMPLEMENTED AND VERIFIED | `alignment::align`, API capture/list/replay, migration 0013 and `Intelligence.jsx`: common cutoff/sequence, required-frame/feature fail-closed policy, evidence counts, directional contradictions, context/confirmation and frozen replay. Verified on all six intervals using synthetic fixtures; new strategy execution integration belongs to later milestones. |
+| Market regimes | PARTIALLY IMPLEMENTED | `intelligence::classify`: UNKNOWN, TREND_UP/DOWN, RANGE, HIGH_VOLATILITY, TRANSITION, evidence votes. Other target regimes, sessions, events and calibrated uncertainty are absent. |
+| Strategy intelligence / opportunity ranking | PARTIALLY IMPLEMENTED | `QuantModel` baseline and channel-breakout evidence; fixed two-model evaluator. `strategy::assess` is the legacy M1 baseline. Eight independent strategy families, configurable registry, selector and ranked portfolio opportunities are absent. |
+| Risk-based sizing | IMPLEMENTED AND VERIFIED | `risk::check_risk`, `execution::risk_with_costs` reject invalid metadata/sizing and do not force minimum lots. Fresh Rust/HTTP/adapter regressions pass; wider portfolio policies remain partial in the separate portfolio capability. |
+| Portfolio intelligence | PARTIALLY IMPLEMENTED | `governance.rs`, `supervisor.rs`, paper/backtest aggregate open risk and risk groups. No rolling correlation, factor model, constrained allocation, portfolio stress/ES/CVaR engine. |
+| Global safety interlock and reviewed recovery | IMPLEMENTED AND VERIFIED | `autonomy::entry_blocker/require_entry/clear_latch`: persistent global stop, supervisor freshness/build checks, revision-based recovery and guarded paper/demo entry paths. Fresh regressions pass; original modules remain byte-identical. |
+| Controlled MT5 demo execution | BLOCKED BY EXTERNAL DEPENDENCY | `broker.rs`, `orders::reconcile`, `broker-adapter/mt5_demo.py`: durable pre-dispatch reservation, unknown outcome blocks resend, matching demo account, FOK and native SL/TP. Python fault tests pass; real Windows terminal, broker behavior and MQL5 compilation unverified. |
+| Position lifecycle | PARTIALLY IMPLEMENTED | Paper stop/target and quote/bar accounting; cumulative demo deal reconciliation. No complete governed break-even/trailing/partial-profit/regime-change exit policy. |
+| AI providers and agents | PARTIALLY IMPLEMENTED | `ai::fast_advisory` Groq/Cerebras and `deep_research` OpenAI HTTP helpers exist but are unused (`main.rs` allows dead code). No operational fast/deep loops, strict domain schema, persisted usage, research memory or implemented mock provider. No API keys supplied. |
+| Research and backtesting | PARTIALLY IMPLEMENTED | `backtest.rs`, `research.rs`, `causality.rs`, `research_jobs.rs`: cost-aware multi-symbol M1 replay, chronological folds/holdout, cost stress, day-cluster bootstrap, sampled causality, durable jobs and reviewed paper activation. No multi-timeframe/multi-strategy research, nested/purged validation, PBO/DSR, champion/challenger or counterfactual engine. |
+| Replay and audit | PARTIALLY IMPLEMENTED | Migrations 0012–0013 protect native bars and per-frame/aligned frozen evidence against update/delete. Source/input/result hashes and exact frozen replay are locally verified. A complete immutable cross-service event journal and operational replay remain pending. |
+| Health and autonomy levels | PARTIALLY IMPLEMENTED | `operations::startup/watchdog`, `supervisor.rs`, `autonomy.rs`: restart pauses accounts, stale evidence halts entries, research scheduler cannot promote. No explicit levels 0–6 or model/feature/strategy drift service. |
+| Database migrations and recovery | IMPLEMENTED AND VERIFIED | 13 migration files, SQLite WAL, canonical single-writer lock, online backup and paused restore. Existing restore/contract tests and fresh populated-v1.1→0013 upgrade test pass. Original observations/snapshots and 12 migration bytes are preserved. Production-scale restore/soak remains externally unverified. |
+| React command centre | PARTIALLY IMPLEMENTED | `App.jsx`, `Intelligence.jsx`, `Operations.jsx`, memory-only bearer API service. Real database/control panels and conspicuously labelled opt-in simulation; depth/flow/portfolio-model panels explicitly unavailable. Full target labs and operational AI/portfolio views absent. Fresh npm install, lint and production build pass. |
+| Docker / VPS | PARTIALLY IMPLEMENTED | Pinned slim Rust builder, complete engine-hash source context, optional CA secret, filtered frontend build and non-root copy ownership are corrected. Both images build and their authenticated nginx/API/migration/replay pair runs locally with matching native fingerprints. VPS deployment, long-term storage/monitoring and production qualification remain pending. |
+| Production / profitable / funded operation | NOT IMPLEMENTED | No forward MT5 acceptance, operational soak, genuine performance evidence or release qualification. Funded execution remains unavailable. Compilation does not satisfy platform completion. |
+
+## Current checkpoint — v1.2.0
+
+Milestones 0–1 are locally implemented and verified. Fresh baseline validation passed 78 Rust tests, 34 Python tests, 39 named compiled HTTP checks, formatting, Clippy, locked builds, clean frontend install, lint and production build.
+
+The new milestone passes 92 Rust tests, 38 Python tests, 53 named compiled HTTP checks and real Chromium UI checks at desktop/mobile sizes. Feature-specific readiness, new structural/tick-volume evidence, purpose-specific recovery state, typed aligned snapshots, immutable storage/replay and real API/UI integration are **IMPLEMENTED AND VERIFIED** within this milestone's local synthetic-fixture acceptance scope. The wider feature/regime/strategy/portfolio/AI/operational target remains partial as described in the baseline inventory. See `MILESTONE_1.md` and `RELEASE_STATUS.md` for the exact final state.
+
+Twenty original safety, execution and research modules remain byte-identical; all legacy regressions still pass. No MT5 terminal, external AI provider or actual broker trade has been verified. No new execution path was activated.
+
+## Roadmap and continuation
+
+Milestone 0: completed source baseline preservation, fresh tests/builds, reproducibility corrections and engineering records.
+
+Milestone 1: completed partial recovery truthfulness and retry isolation; feature-specific warmup/metadata, EMA20/100/200, confirmed structure and relative tick volume; typed common-cutoff alignment with required-frame/feature abstention; immutable persistence/replay and actual API/frontend integration; causality, worker and HTTP regressions.
+
+Milestones 2–10 remain pending and must follow in the directive's order. Do not activate new intelligence in paper/demo entry paths before the strategy, risk, portfolio and execution gates for those pathways are implemented and verified. Existing legacy pathways and safety controls are preserved.

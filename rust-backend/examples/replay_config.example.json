@@ -1,0 +1,25 @@
+{
+  "initial_equity": 1000.0,
+  "risk_percent": 0.25,
+  "max_open_risk_percent": 1.0,
+  "min_net_rr": 1.5,
+  "roundtrip_commission_per_lot": 7.0,
+  "rules": {
+    "version": "baseline-v1",
+    "min_quant_score": 80.0,
+    "max_spread_points": 80.0,
+    "min_adx": 25.0
+  },
+  "specs": [
+    {
+      "symbol": "EURUSD",
+      "point_size": 0.00001,
+      "tick_size": 0.00001,
+      "tick_value_per_lot": 1.0,
+      "min_lot": 0.01,
+      "max_lot": 100.0,
+      "lot_step": 0.01,
+      "margin_per_lot": 1500.0
+    }
+  ]
+}

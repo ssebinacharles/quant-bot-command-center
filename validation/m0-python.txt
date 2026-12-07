@@ -1,0 +1,39 @@
+test_execution_disabled (test_demo_adapter.AdapterFaultTests.test_execution_disabled) ... ok
+test_journal_excludes_second_process_handle (test_demo_adapter.AdapterFaultTests.test_journal_excludes_second_process_handle) ... ok
+test_lost_send_response_is_not_retried (test_demo_adapter.AdapterFaultTests.test_lost_send_response_is_not_retried) ... ok
+test_network_scope (test_demo_adapter.AdapterFaultTests.test_network_scope) ... ok
+test_preflight_never_sends (test_demo_adapter.AdapterFaultTests.test_preflight_never_sends) ... ok
+test_real_account_refused (test_demo_adapter.AdapterFaultTests.test_real_account_refused) ... ok
+test_reserved_before_send (test_demo_adapter.AdapterFaultTests.test_reserved_before_send) ... ok
+test_adverse_price_and_stale_tick_rejected (test_demo_adapter.RequestGuardTests.test_adverse_price_and_stale_tick_rejected) ... ok
+test_market_execution_and_repricing_rejected (test_demo_adapter.RequestGuardTests.test_market_execution_and_repricing_rejected) ... ok
+test_missing_profit_calculation_fails_closed (test_demo_adapter.RequestGuardTests.test_missing_profit_calculation_fails_closed) ... ok
+test_native_protection_and_fok (test_demo_adapter.RequestGuardTests.test_native_protection_and_fok) ... ok
+test_api_contains_separate_read_only_routes (test_forward_contract_smoke.ForwardDataContracts.test_api_contains_separate_read_only_routes) ... ok
+test_atomic_forward_quote_paper_transition_rollback (test_forward_contract_smoke.ForwardDataContracts.test_atomic_forward_quote_paper_transition_rollback) ... ok
+test_bridge_files_are_receive_only (test_forward_contract_smoke.ForwardDataContracts.test_bridge_files_are_receive_only) ... ok
+test_forward_paper_is_not_enabled_by_migration (test_forward_contract_smoke.ForwardDataContracts.test_forward_paper_is_not_enabled_by_migration) ... ok
+test_forward_trade_schema_records_quote_exit (test_forward_contract_smoke.ForwardDataContracts.test_forward_trade_schema_records_quote_exit) ... ok
+test_repeated_tick_and_position_identity_cannot_duplicate (test_forward_contract_smoke.ForwardDataContracts.test_repeated_tick_and_position_identity_cannot_duplicate) ... ok
+test_sql_does_not_allow_fake_account_identity_without_source (test_forward_contract_smoke.ForwardDataContracts.test_sql_does_not_allow_fake_account_identity_without_source) ... ok
+test_missing_history_is_error_not_empty_success (test_market_sync.MarketSyncTests.test_missing_history_is_error_not_empty_success) ... ok
+test_no_order_api_in_worker (test_market_sync.MarketSyncTests.test_no_order_api_in_worker) ... ok
+test_partial_and_empty_ranges_are_reported_for_server_gap_recovery (test_market_sync.MarketSyncTests.test_partial_and_empty_ranges_are_reported_for_server_gap_recovery) ... ok
+test_remote_plaintext_or_url_secrets_are_rejected (test_market_sync.MarketSyncTests.test_remote_plaintext_or_url_secrets_are_rejected) ... ok
+test_tail_is_attempted_after_history_failure (test_market_sync.MarketSyncTests.test_tail_is_attempted_after_history_failure) ... ok
+test_utc_range_alias_and_closed_candle (test_market_sync.MarketSyncTests.test_utc_range_alias_and_closed_candle) ... ok
+test_wrong_point_size_is_rejected (test_market_sync.MarketSyncTests.test_wrong_point_size_is_rejected) ... ok
+test_wrong_terminal_identity (test_market_sync.MarketSyncTests.test_wrong_terminal_identity) ... ok
+test_committed_wal_preserved_and_restore_paused (test_recovery.RecoveryTests.test_committed_wal_preserved_and_restore_paused) ... ok
+test_non_snail_database_rejected (test_recovery.RecoveryTests.test_non_snail_database_rejected) ... ok
+test_duplicate_paper_intent_is_blocked (test_sqlite_contract_smoke.PaperContracts.test_duplicate_paper_intent_is_blocked) ... ok
+test_paper_account_cannot_disable_halt_by_invalid_state (test_sqlite_contract_smoke.PaperContracts.test_paper_account_cannot_disable_halt_by_invalid_state) ... ok
+test_paper_disabled_by_default_requires_setup (test_sqlite_contract_smoke.PaperContracts.test_paper_disabled_by_default_requires_setup) ... ok
+test_atomic_failure_rolls_back_candle (test_sqlite_contract_smoke.SQLiteContracts.test_atomic_failure_rolls_back_candle) ... ok
+test_no_missing_market_table_or_audit_table (test_sqlite_contract_smoke.SQLiteContracts.test_no_missing_market_table_or_audit_table) ... ok
+test_uniqueness (test_sqlite_contract_smoke.SQLiteContracts.test_uniqueness) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 0.245s
+
+OK

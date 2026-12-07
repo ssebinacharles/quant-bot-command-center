@@ -1,0 +1,18 @@
+test_api_contains_separate_read_only_routes (test_forward_contract_smoke.ForwardDataContracts.test_api_contains_separate_read_only_routes) ... ok
+test_atomic_forward_quote_paper_transition_rollback (test_forward_contract_smoke.ForwardDataContracts.test_atomic_forward_quote_paper_transition_rollback) ... ok
+test_bridge_files_are_receive_only (test_forward_contract_smoke.ForwardDataContracts.test_bridge_files_are_receive_only) ... ok
+test_forward_paper_is_not_enabled_by_migration (test_forward_contract_smoke.ForwardDataContracts.test_forward_paper_is_not_enabled_by_migration) ... ok
+test_forward_trade_schema_records_quote_exit (test_forward_contract_smoke.ForwardDataContracts.test_forward_trade_schema_records_quote_exit) ... ok
+test_repeated_tick_and_position_identity_cannot_duplicate (test_forward_contract_smoke.ForwardDataContracts.test_repeated_tick_and_position_identity_cannot_duplicate) ... ok
+test_sql_does_not_allow_fake_account_identity_without_source (test_forward_contract_smoke.ForwardDataContracts.test_sql_does_not_allow_fake_account_identity_without_source) ... ok
+test_duplicate_paper_intent_is_blocked (test_sqlite_contract_smoke.PaperContracts.test_duplicate_paper_intent_is_blocked) ... ok
+test_paper_account_cannot_disable_halt_by_invalid_state (test_sqlite_contract_smoke.PaperContracts.test_paper_account_cannot_disable_halt_by_invalid_state) ... ok
+test_paper_disabled_by_default_requires_setup (test_sqlite_contract_smoke.PaperContracts.test_paper_disabled_by_default_requires_setup) ... ok
+test_atomic_failure_rolls_back_candle (test_sqlite_contract_smoke.SQLiteContracts.test_atomic_failure_rolls_back_candle) ... ok
+test_no_missing_market_table_or_audit_table (test_sqlite_contract_smoke.SQLiteContracts.test_no_missing_market_table_or_audit_table) ... ok
+test_uniqueness (test_sqlite_contract_smoke.SQLiteContracts.test_uniqueness) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.086s
+
+OK

@@ -1,0 +1,54 @@
+PASS: supervisor is ready and autonomy status requires authentication
+PASS: global stop works before account setup
+PASS: review requires current stop revision
+PASS: v1.1 authenticated, versioned six-timeframe contracts for two markets
+PASS: v1.1 synchronization plans cover every configured market and timeframe
+PASS: v1.1 all feature families compute from real API records; a gap blocks its lane
+PASS: v1.1 partial nonempty batch is recorded without claiming complete requested history
+PASS: v1.1 durable recovery retry deadline is supplied after partial ingestion
+PASS: v1.1 successful latest-bar batch preserves an older recovery failure and its backoff
+PASS: v1.1 common-cutoff snapshot abstains for one missing required timeframe
+PASS: v1.1 persistent recovery cursor stops at the missing bar
+PASS: v1.1 incomplete point-in-time snapshot is retained with its blockers
+PASS: v1.1 late recovery advances the cursor only after filling the gap
+PASS: v1.1 late gap repair cannot rewrite an earlier point-in-time snapshot
+PASS: v1.1 serialized immutable inputs reproduce the original blocked result exactly
+PASS: v1.1 later knowledge yields a new ready snapshot
+PASS: v1.1 late repair does not rewrite a frozen aligned snapshot
+PASS: v1.1 blocked aligned evidence replays exactly after history recovery
+PASS: v1.1 all six native frames share one ready decision cutoff and knowledge ceiling
+PASS: v1.1 aligned per-frame evidence uses the same frozen cutoff and observation sequence
+PASS: v1.1 aligned ready replay verifies both hashes and grants no order authority
+PASS: v1.1 aligned evidence history and current status use persisted API records
+PASS: v1.1 unknown required features never become automatic approval
+PASS: v1.1 ready feature/regime/strategy snapshot replays with matching input and output hashes
+PASS: v1.1 duplicate delivery is idempotent
+PASS: v1.1 duplicate retries cannot refresh the original knowledge timestamp
+PASS: v1.1 aligned evidence cannot be overwritten or deleted through SQL
+PASS: v1.1 conflicting, unclosed and mixed-market data are rejected
+PASS: v1.1 synchronization failures are visible on the real status API
+PASS: v1.1 historical synchronization never enters the trading or demo-command queues
+PASS: v1.1 snapshot evidence is queryable for dashboard review
+PASS: v1.1 configuration change creates an isolated dataset generation
+PASS: v1.1 previous-generation evidence survives configuration changes
+PASS: v1.1 previous-generation aligned evidence survives configuration changes
+PASS: v1.1 a later invalid candle rolls back earlier inserts and cannot advance recovery
+PASS: compiled API matches source release version
+PASS: auth and live prohibition
+PASS: immutable paused setup and required policy
+PASS: telemetry idempotency
+PASS: late identical tick retry cannot refresh feed
+PASS: history warmup plus one audited closed candle
+PASS: demo cannot enable without qualified evidence
+PASS: reproducible job identity
+PASS: research worker completes (None)
+PASS: synthetic research cannot qualify
+PASS: research includes sampled prefix causality diagnostic
+PASS: scheduled research can be disabled
+PASS: emergency stop is persistent
+PASS: clearing global stop cannot restart a halted account
+PASS: second API cannot own the same ledger
+PASS: v1.1 configuration survives process restart
+PASS: v1.1 immutable snapshot replays after process restart
+PASS: logout revokes the session
+HTTP_SMOKE_PASSED — synthetic fixtures only; no broker calls

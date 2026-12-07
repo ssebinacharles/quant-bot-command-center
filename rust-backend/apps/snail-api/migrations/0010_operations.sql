@@ -1,0 +1,2 @@
+CREATE TABLE service_state(id INTEGER PRIMARY KEY CHECK(id=1),started_at_ms INTEGER NOT NULL,heartbeat_ms INTEGER NOT NULL,engine_hash TEXT NOT NULL);
+CREATE TABLE research_schedule(id INTEGER PRIMARY KEY CHECK(id=1),enabled INTEGER NOT NULL DEFAULT 0,plan_json TEXT NOT NULL,every_seconds INTEGER NOT NULL CHECK(every_seconds BETWEEN 3600 AND 604800),next_run_ms INTEGER NOT NULL,last_job_id TEXT,last_error TEXT);

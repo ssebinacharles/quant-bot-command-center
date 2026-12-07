@@ -1,0 +1,82 @@
+{
+  "source_id": "EDIT-BROKER-SOURCE-v1",
+  "history_bars": 240,
+  "markets": [
+    {
+      "symbol": "EURUSD",
+      "broker_symbol": "EURUSD",
+      "point_size": 1e-05,
+      "timeframes": [
+        {
+          "timeframe": "M1",
+          "offset_seconds": 0
+        },
+        {
+          "timeframe": "M5",
+          "offset_seconds": 0
+        },
+        {
+          "timeframe": "M15",
+          "offset_seconds": 0
+        },
+        {
+          "timeframe": "H1",
+          "offset_seconds": 0
+        },
+        {
+          "timeframe": "H4",
+          "offset_seconds": 0
+        },
+        {
+          "timeframe": "D1",
+          "offset_seconds": 0
+        }
+      ],
+      "windows": [
+        {
+          "start_minute": 0,
+          "end_minute": 7200
+        }
+      ],
+      "closures": []
+    },
+    {
+      "symbol": "XAUUSD",
+      "broker_symbol": "XAUUSD",
+      "point_size": 0.01,
+      "timeframes": [
+        {
+          "timeframe": "M1",
+          "offset_seconds": 0
+        },
+        {
+          "timeframe": "M5",
+          "offset_seconds": 0
+        },
+        {
+          "timeframe": "M15",
+          "offset_seconds": 0
+        },
+        {
+          "timeframe": "H1",
+          "offset_seconds": 0
+        },
+        {
+          "timeframe": "H4",
+          "offset_seconds": 0
+        },
+        {
+          "timeframe": "D1",
+          "offset_seconds": 0
+        }
+      ],
+      "windows": [
+        {
+          "start_minute": 0,
+          "end_minute": 7200
+        }
+      ],
+      "closures": []
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "version": "1.2.0",
+  "engine_hash": "468f2eff3e603113b435cedc173f8b2a3bfe2c929c18e4f4cc1a2be07aae0123",
+  "api_image": "sha256:5217dd3339b837d1c32f3600b727e38339003892da7399755c667e43da029996",
+  "frontend_image": "sha256:e1c1ad4b49a971b7bdc4b51ce73fe5dab7622faf7f441ab507d55f9acd03bbc3",
+  "fixture": "SYNTHETIC ONLY",
+  "passed": true
+}

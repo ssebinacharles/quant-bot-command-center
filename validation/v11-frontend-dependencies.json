@@ -1,0 +1,6 @@
+{
+  "installed_versions_compared": 163,
+  "missing_nonoptional": [],
+  "version_mismatches": [],
+  "install_mode": "Reused locked installed dependency cache; clean npm ci not repeated"
+}

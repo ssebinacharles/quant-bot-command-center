@@ -1,0 +1,1609 @@
+{
+  "baseline_commit": "a4d194b8a72b164b40d827c758e848afd7a7e607",
+  "uploaded_archive_sha256": "6ef3b4f21ce7da6b385b714d4fa4ea0ee2a3273220691edbc1157263b8db3f33",
+  "files": [
+    {
+      "path": ".dockerignore",
+      "bytes": 115,
+      "sha256": "681c5702bf71aa95c8358bc3ecf4b17011867cedfa85072c4198b634429294dc"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "bytes": 1181,
+      "sha256": "4ae1f8eaa362eb812eaacf2d305dd4527938113e060856c56f0fead33227d4d7",
+      "lines": 33
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 199,
+      "sha256": "07a77e7e64f06519e8078f7ac38b5677a134fb967af360f5fb575a7e6aa6bb8e"
+    },
+    {
+      "path": "BUILD_PLAN.md",
+      "bytes": 1588,
+      "sha256": "48ca52e5732449fe1c710b387c0bcbd1a8f178b841a670e26e7148c55621413f",
+      "lines": 20
+    },
+    {
+      "path": "README.md",
+      "bytes": 8583,
+      "sha256": "06796dab745ff60b6deb38e6b33656f9ff49d12b8135e66e7ec803b78014e96f",
+      "lines": 90
+    },
+    {
+      "path": "broker-adapter/config.example.json",
+      "bytes": 445,
+      "sha256": "5d539c62c930fa31f30b3271b98dde10f97f78ce95e1d58e74f9fa31cbdccbb0"
+    },
+    {
+      "path": "broker-adapter/mt5_demo.py",
+      "bytes": 16499,
+      "sha256": "4491a1348d28ae6a4082ea57a9d819fd934c63e5190f43ccd0c340d6690e2fe5",
+      "lines": 293,
+      "declarations": [
+        "def now_ms():",
+        "def require(ok, reason):",
+        "class NoRedirect(urllib.request.HTTPRedirectHandler):",
+        "def redirect_request(self, req, fp, code, msg, headers, newurl):",
+        "class Client:",
+        "def __init__(self, url, token):",
+        "def post(self, path, data):",
+        "class Journal:",
+        "def __init__(self, path):",
+        "def reserve(self, command):",
+        "def state(self, command_id):",
+        "def mark(self, command_id, state, detail):",
+        "def rejected(self, command, detail):",
+        "def close(self):",
+        "def identity(mt5, cfg):",
+        "def build_request(mt5, cfg, c):",
+        "def dispatch(mt5, cfg, journal, c):",
+        "def report(mt5, cfg, journal, c, created_ms):",
+        "def candle(symbol, r):",
+        "def publish(mt5, cfg, client, history_done):",
+        "def run(cfg):"
+      ]
+    },
+    {
+      "path": "docs/CONTRACTS.md",
+      "bytes": 4704,
+      "sha256": "0bd172cc1434ce6d1b19e415d855c437c14441fa37f8d7cacb08fd3b08365b44",
+      "lines": 89
+    },
+    {
+      "path": "docs/MASTER_TARGET_SPECIFICATION.md",
+      "bytes": 100799,
+      "sha256": "4bb9e3facdc910d3e876f26d1358a77a90586c74c6348ae0ecd16c22551db730",
+      "lines": 2044
+    },
+    {
+      "path": "docs/MIGRATION_MAP.md",
+      "bytes": 2694,
+      "sha256": "a4ccf3fefe0c1daddefee96b23b545ed04cce35cbe1930c8497f29a1646fd850",
+      "lines": 33
+    },
+    {
+      "path": "docs/OPEN_SOURCE_BENCHMARKS.md",
+      "bytes": 2637,
+      "sha256": "01b2ed1a16fd0665541638e3abdccbbdf983d65bb518f536f2683e33d7011b27",
+      "lines": 14
+    },
+    {
+      "path": "docs/OPERATIONS_RUNBOOK.md",
+      "bytes": 7282,
+      "sha256": "3fe2ae7aa77a5d01ff597e47334ea190def183d21a99a8bfa07e787452285b0a",
+      "lines": 71
+    },
+    {
+      "path": "docs/PROFITABILITY_AND_RELEASE_GATES.md",
+      "bytes": 3861,
+      "sha256": "6b7262021c0f458281c679086d2f339af36f938be39213116ed11a7860085df2",
+      "lines": 30
+    },
+    {
+      "path": "docs/PROFITABILITY_RISK_AND_DEMAND_REVIEW.md",
+      "bytes": 18720,
+      "sha256": "946e9c388f8fe49696023b756f700fdaebe8aa8a3053464403e3a10485be121f",
+      "lines": 262
+    },
+    {
+      "path": "docs/RECOVERY_NOTE.md",
+      "bytes": 414,
+      "sha256": "52ab432b76e4a13a670972ee1d3acddff712eb599c945f12b60ed73590184e89",
+      "lines": 3
+    },
+    {
+      "path": "docs/RELEASE_STATUS.md",
+      "bytes": 6227,
+      "sha256": "f31cb4192e28e6f3ded37d532a70aadc05728d72a0fb3268a3a75fda37db8d48",
+      "lines": 51
+    },
+    {
+      "path": "docs/RELEASE_V05.md",
+      "bytes": 1500,
+      "sha256": "154c7e7a84d6a2b202411190551cbd39e021e5e4405505dfe1f6ea0063baa8b6",
+      "lines": 11
+    },
+    {
+      "path": "docs/RELEASE_V06.md",
+      "bytes": 585,
+      "sha256": "974c46376e36adf9ec17a17d9b9f07a90efb5c1eaeec6819ef31b502b0af6e35",
+      "lines": 4
+    },
+    {
+      "path": "docs/RELEASE_V07.md",
+      "bytes": 825,
+      "sha256": "d8a8505bf4929fb3799b9e0983c9673bc8fd78b410fe59298c9c815858e82b9a",
+      "lines": 4
+    },
+    {
+      "path": "docs/RELEASE_V08.md",
+      "bytes": 2070,
+      "sha256": "e435b688b5a885aec56a33bfe7f8fa0b07cba451e48126598159d753105f3446",
+      "lines": 15
+    },
+    {
+      "path": "docs/RELEASE_V09.md",
+      "bytes": 1846,
+      "sha256": "c982e9dc885ad07bc6d278a71ae7f567a448e1e4961b171ab09ce54f6738b43a",
+      "lines": 11
+    },
+    {
+      "path": "docs/RELEASE_V10.md",
+      "bytes": 1181,
+      "sha256": "920f32c29eb538c675a9444d9573dd9e3f78a2bfb10e4b746e8532a82213cc3b",
+      "lines": 9
+    },
+    {
+      "path": "docs/RELEASE_V101.md",
+      "bytes": 2789,
+      "sha256": "7d29f808e47877f889198cf18add05109b2a6112fae5aa06f12cb88ac548cf1d",
+      "lines": 21
+    },
+    {
+      "path": "docs/RELEASE_V11.md",
+      "bytes": 5257,
+      "sha256": "c269244fb41515ae20ceb6cabd0c94b6ef8a6b444ed84a023655805c6d154cf4",
+      "lines": 41
+    },
+    {
+      "path": "docs/SYSTEM_FLOW.md",
+      "bytes": 5489,
+      "sha256": "572d27cd395a5318e266a25f34b7186a84339194d510d623c08a4ce60d318b46",
+      "lines": 96
+    },
+    {
+      "path": "docs/V02_SECURITY_AND_DATA_FIXES.md",
+      "bytes": 4292,
+      "sha256": "5a86a36a29819a6bfbd3699f73fe43f7b5be9efe716379b8e90201d03b260bd7",
+      "lines": 91
+    },
+    {
+      "path": "docs/V03_RELIABILITY_SPRINT.md",
+      "bytes": 6176,
+      "sha256": "0db5c0faeddaf828d2a49aaca7ebb983564bef5b4977a79e80bf8cdcb89978df",
+      "lines": 121
+    },
+    {
+      "path": "docs/V04_PAPER_ENGINE.md",
+      "bytes": 6718,
+      "sha256": "917174db3dca2ccbe8d6a05934dfc6ddd747454627d9670f81c50f1a4848eb67",
+      "lines": 83
+    },
+    {
+      "path": "docs/V05_FORWARD_QUOTES_AND_BROKER_TELEMETRY.md",
+      "bytes": 9943,
+      "sha256": "e1cee2e9576a27258286cf26d9c9cb70a7d100f9b64bcd6acb866e8d6740e0ff",
+      "lines": 89
+    },
+    {
+      "path": "docs/V10_API.md",
+      "bytes": 4278,
+      "sha256": "326c3051f72b7bc5eea5c9f6f8bf87385df181a4b7f31cf6c31bc5bf03eb889e",
+      "lines": 50
+    },
+    {
+      "path": "docs/V11_MARKET_DATA.md",
+      "bytes": 11990,
+      "sha256": "08f819a211778e5b3f6d78746ec67522704d330150bf8d782656b31915827985",
+      "lines": 103
+    },
+    {
+      "path": "docs/WINDOWS_QUICKSTART.md",
+      "bytes": 7076,
+      "sha256": "5f8ede3d76da44ac89a7a24854d9398350033c51ebac25cf07f5e5f8407fb7a7",
+      "lines": 103
+    },
+    {
+      "path": "frontend/.gitignore",
+      "bytes": 253,
+      "sha256": "fe718e7babb14f3cbad2d97f08889b9ce5215ed3fe0e43b2b8cfbfb3b9b844e8"
+    },
+    {
+      "path": "frontend/Dockerfile",
+      "bytes": 276,
+      "sha256": "929c867bd296bce329b3dd1f57c378d947e3f084823123f4b097979228e113cb"
+    },
+    {
+      "path": "frontend/README.md",
+      "bytes": 810,
+      "sha256": "97b1b7d079005403e81f7027264a65f202c6bf7e3c4aef95ff965c4900d36989",
+      "lines": 17
+    },
+    {
+      "path": "frontend/eslint.config.js",
+      "bytes": 568,
+      "sha256": "0197d9a843aaae267303c4d1ab1a43afad1afacc7646cdf6cf94a5af6b815fb8",
+      "lines": 21,
+      "declarations": []
+    },
+    {
+      "path": "frontend/index.html",
+      "bytes": 384,
+      "sha256": "fdca3c6495a0d1e12fa554c0b32eee3d5355896e457697639351fb84bd0e05fe"
+    },
+    {
+      "path": "frontend/nginx.conf",
+      "bytes": 574,
+      "sha256": "5ca7c41eafbf474ce6b75acb2801e3103eccf9789f89edd846cbb2e0a0375cc5"
+    },
+    {
+      "path": "frontend/package-lock.json",
+      "bytes": 94825,
+      "sha256": "6cdca417415f96a7e0ee6227cc8e90d67a335928bac80953b4ed1b1d4bd79bf9"
+    },
+    {
+      "path": "frontend/package.json",
+      "bytes": 703,
+      "sha256": "db604f7aea6566772a306f318c2296871912be2e09bd9aeda17dbd0697d9e615"
+    },
+    {
+      "path": "frontend/public/favicon.svg",
+      "bytes": 9522,
+      "sha256": "61bc9a161de58248288e6905425d7180f0624c2865007b97d763fdac12043a66"
+    },
+    {
+      "path": "frontend/public/icons.svg",
+      "bytes": 5031,
+      "sha256": "b45fa506195cfcdef406ba9f0c77b36ddc1a7c224040926ec70abc2fdea7b93a"
+    },
+    {
+      "path": "frontend/src/App.css",
+      "bytes": 16500,
+      "sha256": "6c3ef27651e31f7626adaba2f2c3d64812a4e8149f4508a989de9a1ec823c023"
+    },
+    {
+      "path": "frontend/src/App.jsx",
+      "bytes": 21880,
+      "sha256": "2976de8a9ffd86e03adfab57b36b182de9acbaa69a45358264c7879361c826e7",
+      "lines": 230,
+      "declarations": [
+        "function Resolution({ tiles, selected, setSelected, simulation, readiness = [] }) {",
+        "function BrainBridge({ deep, fast, intents, simulation, mock }) {",
+        "function ResearchView({ snapshot, playbooks, error }) {",
+        "function RiskView({ snapshot }) {",
+        "function StatusTag({ state, label }) { return <span className={`pill ${state === 'good' ? 'g' : state === 'warn' ? 'a' : 'r'}`}>{label}</span>; }",
+        "export default function App() {"
+      ]
+    },
+    {
+      "path": "frontend/src/Intelligence.jsx",
+      "bytes": 12662,
+      "sha256": "22de3d333c73bc2c5dbc8e9d2bfd1f72f12c10ad1e0fcbcaa7c703d694f97d14",
+      "lines": 125,
+      "declarations": [
+        "export default function Intelligence() {",
+        "async function save() {",
+        "async function inspectHistory() {",
+        "async function runReplay(id) {",
+        "async function capture() {",
+        "function select(l) { setSelected(laneKey(l)); setHistory(null); setReplay(null); }"
+      ]
+    },
+    {
+      "path": "frontend/src/Operations.jsx",
+      "bytes": 17142,
+      "sha256": "a7fb114bd0cdeb13aef80532cca161dff48d1fe3f714eb91b547b5bb302d23d8",
+      "lines": 162,
+      "declarations": [
+        "function JsonField({ label, value, onChange, rows = 12 }) { return <label className=\"op-field\">{label}<textarea spellCheck=\"false\" rows={rows} value={value} onChange={e => onChange(e.target.value)} /></label>; }",
+        "function Fact({ label, value, tone = '' }) { return <div className=\"op-fact\"><small>{label}</small><strong className={tone}>{value ?? '\u2014'}</strong></div>; }",
+        "export default function Operations() {",
+        "async function act(path, body) {",
+        "function jsonAction(path, text) {",
+        "async function importBars(event) {",
+        "async function inspect(id) {",
+        "function researchAction(schedule = false) {"
+      ]
+    },
+    {
+      "path": "frontend/src/Panels.jsx",
+      "bytes": 6600,
+      "sha256": "711a4c3266fa0ab56cfd4f97f2516a1b25d59ae9dc61863dbe4c9d20682df99f",
+      "lines": 137,
+      "declarations": [
+        "export function Lines({ series, min, max }) {",
+        "export function PriceChart({ candles, line }) {",
+        "export function Aurora({ buy, sell }) {",
+        "export function Membrane({ t }) {",
+        "export function Vortex({ coh }) {",
+        "export function Cone({ paths }) {",
+        "export function Analog({ past, futures }) {",
+        "export function Bayes({ conf }) {",
+        "export function Ladder({ price, t }) {",
+        "export function Tiles({ tiles }) {",
+        "export function AgentBridge({ names, sol, cel, intents }) {"
+      ]
+    },
+    {
+      "path": "frontend/src/assets/vite.svg",
+      "bytes": 8709,
+      "sha256": "5be21acd42eb7b896e517f4e0f0f11eb5c5d9e54fbbcebe9453f033008fcca6f"
+    },
+    {
+      "path": "frontend/src/format.js",
+      "bytes": 151,
+      "sha256": "b9fcd8c32d173d1f3547c6c0711bff99e8cf6e5040842fde2559d05ff9f25f71",
+      "lines": 1,
+      "declarations": []
+    },
+    {
+      "path": "frontend/src/index.css",
+      "bytes": 180,
+      "sha256": "c122e7996e27fa914439e9c1bda2d13f6718ebe1b381e2636c7ef4af42ca0804"
+    },
+    {
+      "path": "frontend/src/main.jsx",
+      "bytes": 229,
+      "sha256": "4b4b864dbe45253425d0c925337180ec07e204295179f80f59551216f466f618",
+      "lines": 10,
+      "declarations": []
+    },
+    {
+      "path": "frontend/src/marketData.example.json",
+      "bytes": 1558,
+      "sha256": "a73055cc0d83c652f682e55c922f2a6edf70694b1ff2ed67af989c21828536d0"
+    },
+    {
+      "path": "frontend/src/researchPlan.example.json",
+      "bytes": 925,
+      "sha256": "24c5a1bd7e3f9ed9ced8ebb89945ea6a6838aec0bafdc58f007deef6e2d1ec32"
+    },
+    {
+      "path": "frontend/src/services/api.js",
+      "bytes": 3330,
+      "sha256": "d9542d5db78a33b3ca284a54cceece6b32945bd0f8ab4b75e743db59d444a472",
+      "lines": 89,
+      "declarations": [
+        "export function getApiErrorMessage(error) {"
+      ]
+    },
+    {
+      "path": "frontend/src/sim.js",
+      "bytes": 3096,
+      "sha256": "037c291d25dabbf998a6a667f9ec9381412d6f90d0ee8238c02fa8cebd937d0a",
+      "lines": 56,
+      "declarations": [
+        "function fresh() {",
+        "function init() {",
+        "function step(s) {",
+        "export function useSim(on) {"
+      ]
+    },
+    {
+      "path": "frontend/vite.config.js",
+      "bytes": 439,
+      "sha256": "3cfa029085aeb39e26ad6d7363e84b769b0877fe65b6c3007e56aebb35a51ade",
+      "lines": 14,
+      "declarations": []
+    },
+    {
+      "path": "market-sync/mt5_history.py",
+      "bytes": 9216,
+      "sha256": "5a05c33c5bdd963454ec6e14edfc03824efa031327728805bdd3c6277eb120a1",
+      "lines": 173,
+      "declarations": [
+        "class Api:",
+        "def __init__(self, base, token):",
+        "class NoRedirect(urllib.request.HTTPRedirectHandler):",
+        "def redirect_request(self, *_args, **_kwargs):",
+        "def call(self, path, body=None):",
+        "def verify_terminal(mt5, expected_server, expected_login=None):",
+        "def fetch_bars(mt5, lane, request, as_of_ms):",
+        "def sync_lane(api, mt5, plan, lane, expected_server, expected_login=None):",
+        "def main():"
+      ]
+    },
+    {
+      "path": "mt5-bridge/SnailAI_QuoteTelemetry_ReadOnly.mq5",
+      "bytes": 8464,
+      "sha256": "6dd97539e3a03dbe2d2d8f7923f1ba956b54f55b573113ebc69bf8430cc079af"
+    },
+    {
+      "path": "mt5-bridge/SnailAI_ReadOnly_Bridge.mq5",
+      "bytes": 8548,
+      "sha256": "2cc585f4b36d1110f1b9a7902e9a6a9e4f71beec28bf1bdefa68aa6a210e4ee6"
+    },
+    {
+      "path": "ops/compose.yml",
+      "bytes": 593,
+      "sha256": "c6918fcd27799169389cbeeb31dcc2eba5e9140e9207c04ddcce152939d27a56",
+      "lines": 28
+    },
+    {
+      "path": "rust-backend/.env.example",
+      "bytes": 838,
+      "sha256": "fd4a8e9361b972f5a6cbeed3717a57dd79ea0aaa8f2a4baa6ef6b5c0ccff0256"
+    },
+    {
+      "path": "rust-backend/Cargo.lock",
+      "bytes": 65447,
+      "sha256": "85020de777bcf6c3db62c187d109d82bf9d305ae91193af5eefe9613d8664cd6"
+    },
+    {
+      "path": "rust-backend/Cargo.toml",
+      "bytes": 326,
+      "sha256": "c91e81032146f4ea5e0b8ac282a316c9dc032aa61c27c5a29699aca6bd4d8b43",
+      "lines": 13
+    },
+    {
+      "path": "rust-backend/Dockerfile",
+      "bytes": 678,
+      "sha256": "2c49636aba86269558f88b7df37ea9d2a54cc58c005a1155a05aaaaeb5c219dd"
+    },
+    {
+      "path": "rust-backend/apps/snail-api/Cargo.toml",
+      "bytes": 926,
+      "sha256": "68f8638e0aa87f7dcf50c14406d7b7a3066afe5bded906671e258a3271cf34c5",
+      "lines": 30
+    },
+    {
+      "path": "rust-backend/apps/snail-api/migrations/0001_bootstrap.sql",
+      "bytes": 2177,
+      "sha256": "bfcd0edb41c16aa6ca598eaa5c08a03d9dea8a3939c4a218acf48410dcb3c085",
+      "lines": 69
+    },
+    {
+      "path": "rust-backend/apps/snail-api/migrations/0002_research_runs.sql",
+      "bytes": 572,
+      "sha256": "500e8dcd8671b2d96d5f9fd3a8d6116d9d6292c276b77a4df954c90c6f61239a",
+      "lines": 13
+    },
+    {
+      "path": "rust-backend/apps/snail-api/migrations/0003_login_throttle.sql",
+      "bytes": 320,
+      "sha256": "b4696000bbcec334e665d519ab4f7f1297ab2cad627efd9e3fa5f8f0ad774fc8",
+      "lines": 8
+    },
+    {
+      "path": "rust-backend/apps/snail-api/migrations/0004_paper_engine.sql",
+      "bytes": 2847,
+      "sha256": "ec926be5ebe8d6e7dd1577c42115b649f4cf6d0ed8af63db120d1675b263d55c",
+      "lines": 66
+    },
+    {
+      "path": "rust-backend/apps/snail-api/migrations/0005_forward_ticks_and_telemetry.sql",
+      "bytes": 3545,
+      "sha256": "2f45eec9370c77e9eaaf6b9981f9acff3bbd80c70a807f29e1bd9fe353aa805e",
+      "lines": 80
+    },
+    {
+      "path": "rust-backend/apps/snail-api/migrations/0006_execution_accounting.sql",
+      "bytes": 2221,
+      "sha256": "a658872b00641a44fa466296a64e16e1ee63b707ffcf144d4220a5ff783d4322",
+      "lines": 18
+    },
+    {
+      "path": "rust-backend/apps/snail-api/migrations/0007_governance.sql",
+      "bytes": 604,
+      "sha256": "1cd5da183b9a7ba5697c4d7661670805128308fd605400557ce1f6246a26ae29",
+      "lines": 5
+    },
+    {
+      "path": "rust-backend/apps/snail-api/migrations/0008_research_jobs.sql",
+      "bytes": 686,
+      "sha256": "b70daa3af630e32ecd80c99639f57f38873b8d046773b2dc9851a5ddac109b72",
+      "lines": 3
+    },
+    {
+      "path": "rust-backend/apps/snail-api/migrations/0009_demo_execution.sql",
+      "bytes": 2105,
+      "sha256": "9b952bbc0b355e6d1c47647e24f3b4f83f12567dbfff4e2db60ce9ea7cd79084",
+      "lines": 23
+    },
+    {
+      "path": "rust-backend/apps/snail-api/migrations/0010_operations.sql",
+      "bytes": 416,
+      "sha256": "efbd973daa2dc57f0e97d0665406d9902ec6e0b7d62603f65377628be0a2d5d5",
+      "lines": 2
+    },
+    {
+      "path": "rust-backend/apps/snail-api/migrations/0011_autonomy_guard.sql",
+      "bytes": 351,
+      "sha256": "af422a31d3ba7ca2628304c616d43fba70b5dc12a76acefb852243eb08f47589",
+      "lines": 9
+    },
+    {
+      "path": "rust-backend/apps/snail-api/migrations/0012_market_intelligence.sql",
+      "bytes": 2480,
+      "sha256": "34cac0f5bf4a3f75b56fd6702c5814a4c594765e71866bb0101046e8c9cc6c61",
+      "lines": 32
+    },
+    {
+      "path": "rust-backend/apps/snail-api/src/ai.rs",
+      "bytes": 3942,
+      "sha256": "2e7facc0a905bcb39f77ec944817ba10a7266265ee3d4fcf18ce45d11726860d",
+      "lines": 100,
+      "declarations": [
+        "pub struct Advisory {",
+        "pub enum AiFailure {",
+        "pub async fn fast_advisory(",
+        "pub async fn deep_research("
+      ]
+    },
+    {
+      "path": "rust-backend/apps/snail-api/src/auth.rs",
+      "bytes": 4966,
+      "sha256": "0036036812a4493bbe3ea486ed7d9a24726ee852223477b939d60b20e30709ff",
+      "lines": 145,
+      "declarations": [
+        "pub struct LoginRequest {",
+        "pub struct LoginResponse {",
+        "fn unix_time() -> i64 {",
+        "fn digest(token: &str) -> String {",
+        "pub async fn require_auth(headers: &HeaderMap, state: &AppState) -> Result<(), ApiError> {",
+        "pub async fn login(",
+        "pub async fn logout("
+      ]
+    },
+    {
+      "path": "rust-backend/apps/snail-api/src/autonomy.rs",
+      "bytes": 10121,
+      "sha256": "5d300e004bcef1fd7dbd36deee68130e72221a46dd118ec0ab1e2574a6124e18",
+      "lines": 255,
+      "declarations": [
+        "pub async fn watchdog_blocker(",
+        "pub async fn entry_blocker(",
+        "pub async fn require_entry(tx: &mut Transaction<'_, Sqlite>, t: i64) -> Result<(), ApiError> {",
+        "pub async fn latch(tx: &mut Transaction<'_, Sqlite>, reason: &str, t: i64) -> Result<(), ApiError> {",
+        "pub async fn snapshot(tx: &mut Transaction<'_, Sqlite>, t: i64) -> Result<Value, ApiError> {",
+        "pub async fn status(State(s): State<AppState>, h: HeaderMap) -> Result<Json<Value>, ApiError> {",
+        "pub struct Recovery {",
+        "async fn clear_latch(",
+        "pub async fn recover(",
+        "pub async fn seed_watchdog(pool: &sqlx::SqlitePool, t: i64) {",
+        "async fn db() -> sqlx::SqlitePool {",
+        "async fn missing_stale_future_and_wrong_build_fail_closed() {",
+        "async fn stop_before_account_survives_restart_and_requires_current_revision() {",
+        "async fn recovery_preserves_losses_and_keeps_account_halted() {"
+      ]
+    },
+    {
+      "path": "rust-backend/apps/snail-api/src/bin_hash_password.rs",
+      "bytes": 902,
+      "sha256": "7751f20fd118fd254bdb450c8ce9db1b70eeda65a61c47ee39d82bdd7e6a2b3d",
+      "lines": 27,
+      "declarations": [
+        "fn main() {"
+      ]
+    },
+    {
+      "path": "rust-backend/apps/snail-api/src/broker.rs",
+      "bytes": 40606,
+      "sha256": "cad67b5e12f318c66ac6c9fc8cfb626f715778caafe4ebda8d22163d944ab0d9",
+      "lines": 1050,
+      "declarations": [
+        "fn now() -> i64 {",
+        "pub struct Mandate {",
+        "pub struct Command {",
+        "async fn active(",
+        "async fn account(",
+        "fn same_account(m: &SqliteRow, a: &SqliteRow) -> bool {",
+        "async fn flat(tx: &mut Transaction<'_, Sqlite>, id: i64) -> Result<bool, ApiError> {",
+        "pub async fn unresolved(tx: &mut Transaction<'_, Sqlite>) -> Result<i64, ApiError> {",
+        "pub async fn halt(tx: &mut Transaction<'_, Sqlite>, why: &str, t: i64) -> Result<(), ApiError> {",
+        "pub async fn enforce_account(",
+        "pub async fn recovery_account_flat(",
+        "pub async fn configure(",
+        "pub struct Control {",
+        "pub async fn control(",
+        "pub struct Review {",
+        "pub async fn recover(",
+        "pub async fn on_quote(",
+        "pub struct Executor {",
+        "fn executor_matches(b: &Executor, m: &SqliteRow) -> bool {",
+        "pub async fn claim(",
+        "pub async fn pending(",
+        "pub struct Evidence {",
+        "pub async fn evidence(",
+        "pub async fn status(State(s): State<AppState>, h: HeaderMap) -> Result<Json<Value>, ApiError> {",
+        "async fn fixture() -> (AppState, HeaderMap, Command) {",
+        "fn executor() -> Executor {",
+        "async fn global_stop_blocks_ready_command() {",
+        "async fn stale_watchdog_prevents_dispatch() {",
+        "async fn dispatch_is_at_most_once_and_ack_unknown() {",
+        "async fn cumulative_fill_duplicates_and_final_close() {",
+        "async fn qualified_fixture_queues_once_and_real_identity_halts() {"
+      ]
+    },
+    {
+      "path": "rust-backend/apps/snail-api/src/config.rs",
+      "bytes": 2591,
+      "sha256": "a16f1544db59ec95cc53da756f5903324390c5b4b25980a8b3792a9aa38b4bd9",
+      "lines": 64,
+      "declarations": [
+        "pub struct AppConfig {",
+        "pub fn from_env() -> Arc<Self> {"
+      ]
+    },
+    {
+      "path": "rust-backend/apps/snail-api/src/error.rs",
+      "bytes": 1327,
+      "sha256": "019a4f83f5b46084441140831dcc06a6bebdc21e6268267ab24e300d7aec02de",
+      "lines": 47,
+      "declarations": [
+        "pub struct ApiError(pub StatusCode, pub String);",
+        "pub fn unauthorized() -> Self {",
+        "pub fn forbidden() -> Self {",
+        "pub fn invalid(msg: &str) -> Self {",
+        "pub fn unavailable(msg: &str) -> Self {",
+        "fn into_response(self) -> Response {",
+        "fn from(error: sqlx::Error) -> Self {",
+        "fn from(error: serde_json::Error) -> Self {"
+      ]
+    },
+    {
+      "path": "rust-backend/apps/snail-api/src/handlers.rs",
+      "bytes": 37408,
+      "sha256": "e1376f0188c63f0a34199627200a0064dbf503228cd67ace4b69886b9ecc305e",
+      "lines": 841,
+      "declarations": [
+        "fn now() -> i64 {",
+        "fn iso(t: i64) -> String {",
+        "pub async fn live() -> Json<Value> {",
+        "pub async fn ready(State(state): State<AppState>) -> Result<Json<Value>, ApiError> {",
+        "fn provider_status(provider: &str, cfg: &crate::config::AppConfig) -> Value {",
+        "pub struct OverviewQuery {",
+        "async fn snapshot(state: &AppState, requested: Option<String>) -> Result<Value, ApiError> {",
+        "pub async fn overview(",
+        "pub async fn analytics(",
+        "pub async fn market_states(",
+        "pub async fn agents(",
+        "fn valid_sha256(value: &str) -> bool {",
+        "async fn stored_research(state: &AppState) -> Result<Vec<Value>, ApiError> {",
+        "pub async fn list_backtest_runs(",
+        "pub struct BacktestImportRequest {",
+        "pub async fn import_backtest_run(",
+        "pub async fn trades(",
+        "pub async fn list_decisions(",
+        "pub async fn list_playbooks(",
+        "pub struct DraftPlaybookRequest {",
+        "pub async fn create_draft_playbook(",
+        "pub struct RiskPreviewRequest {",
+        "pub async fn risk_preview(",
+        "fn bridge_auth(headers: &HeaderMap, state: &AppState) -> Result<(), ApiError> {",
+        "pub async fn ingest_candle(",
+        "pub async fn ingest_history(",
+        "async fn setup() -> (AppState, HeaderMap) {",
+        "fn candle() -> Candle {",
+        "async fn candle_and_audit_are_one_transaction() {",
+        "async fn audit_failure_rolls_back_new_candle() {"
+      ]
+    },
+    {
+      "path": "rust-backend/apps/snail-api/src/intelligence.rs",
+      "bytes": 20726,
+      "sha256": "08516b88b11d8b7c480c00a0caa4833ff24e5653876ecbd00c402f37a5ee3e9a",
+      "lines": 442,
+      "declarations": [
+        "fn now() -> i64 {",
+        "fn hash(s: &str) -> String {",
+        "fn conflict(s: &str) -> ApiError {",
+        "async fn active(c: &mut SqliteConnection) -> Result<Option<(String, DataConfig, i64)>, ApiError> {",
+        "pub struct Configure {",
+        "pub async fn configure(",
+        "pub async fn plan(State(s): State<AppState>, h: HeaderMap) -> Result<Json<Value>, ApiError> {",
+        "pub struct Batch {",
+        "async fn capture(",
+        "pub async fn ingest(",
+        "pub async fn status(State(s): State<AppState>, h: HeaderMap) -> Result<Json<Value>, ApiError> {",
+        "pub struct SnapshotRequest {",
+        "pub async fn snapshot(",
+        "pub struct SnapshotQuery {",
+        "pub async fn list(",
+        "pub async fn replay("
+      ]
+    },
+    {
+      "path": "rust-backend/apps/snail-api/src/main.rs",
+      "bytes": 6342,
+      "sha256": "47f5ae60fd5711a3d674e9e1500e0fc47eb746cf11966a85a306c99d5febf267",
+      "lines": 160,
+      "declarations": [
+        "pub struct AppState {",
+        "async fn main() -> Result<(), Box<dyn std::error::Error>> {"
+      ]
+    },
+    {
+      "path": "rust-backend/apps/snail-api/src/operations.rs",
+      "bytes": 14776,
+      "sha256": "cf264a370eef80e365540c38e1fdbbfe8e389f5ce0f3e478f936db08e6f45997",
+      "lines": 340,
+      "declarations": [
+        "fn now() -> i64 {",
+        "pub fn database_lock(path: &Path) -> Result<File, Box<dyn std::error::Error>> {",
+        "pub async fn startup(pool: &SqlitePool) -> Result<(), ApiError> {",
+        "pub async fn watchdog_once(s: &AppState) -> Result<(), ApiError> {",
+        "pub async fn watchdog(s: AppState) {",
+        "pub struct Stop {",
+        "pub async fn stop(",
+        "pub async fn status(State(s): State<AppState>, h: HeaderMap) -> Result<Json<Value>, ApiError> {",
+        "fn writer_lock_excludes_second_owner() {",
+        "async fn startup_pauses_and_preserves_risk() {",
+        "async fn resumed_watchdog_does_not_erase_an_interruption() {",
+        "async fn watchdog_stops_without_new_ticks() {"
+      ]
+    },
+    {
+      "path": "rust-backend/apps/snail-api/src/paper.rs",
+      "bytes": 71072,
+      "sha256": "ea9899c8a64d5c6024a80aa46bbaa691c821dae86c0b787ca2a4d742dd334eb0",
+      "lines": 1592,
+      "declarations": [
+        "fn current_time() -> i64 {",
+        "pub struct PaperSetup {",
+        "fn default_execution_mode() -> String {",
+        "fn default_max_dd() -> f64 {",
+        "pub async fn setup(",
+        "pub struct PaperEnable {",
+        "pub async fn set_enabled(",
+        "pub async fn add_symbol(",
+        "pub async fn status(",
+        "fn side_from_db(s: &str) -> Option<Side> {",
+        "fn calculate_exit(",
+        "fn read_spec(row: &sqlx::sqlite::SqliteRow) -> SymbolSpec {",
+        "async fn event(",
+        "pub(crate) async fn halt(",
+        "pub async fn on_closed_bar(",
+        "fn bar() -> Candle {",
+        "fn both_stop_and_target_hit_means_stop() {",
+        "fn sell_stop_uses_ask_not_bid() {",
+        "fn bad_gap_worsens_fill() {",
+        "async fn test_db() -> sqlx::SqlitePool {",
+        "fn buy_signal(c: &Candle) -> Assessment {",
+        "async fn bar_once(pool: &sqlx::SqlitePool, c: &Candle, a: &Assessment, key: &str) {",
+        "async fn next_bar_paper_fill_then_stop_first() {",
+        "async fn active_trade_with_missing_bar_halts_paper_engine() {",
+        "fn near(a: f64, b: f64, tolerance: f64) -> bool {",
+        "fn same_contract(a: &SymbolSpec, b: &SymbolSpec) -> bool {",
+        "async fn queue_forward_intent(",
+        "pub async fn on_forward_quote(",
+        "async fn db() -> sqlx::SqlitePool {",
+        "async fn seed(pool: &sqlx::SqlitePool, broker_age: i64) {",
+        "async fn tick(pool: &sqlx::SqlitePool, bid: f64, ask: f64, ts: i64) -> bool {",
+        "async fn global_stop_blocks_entries_but_keeps_exit_accounting() {",
+        "async fn forward_fill_uses_quote_not_historical_bar_open() {",
+        "async fn multiple_intents_cannot_overfill_one_symbol() {",
+        "async fn costs_and_latency_are_shared_and_cash_reconciles() {",
+        "async fn stale_broker_snapshot_rejects_forward_entry() {",
+        "async fn forward_stop_uses_next_received_bid_and_actual_worse_gap() {",
+        "async fn major_gap_halts_new_paper_entries_but_allows_quote_evaluation() {",
+        "pub async fn latest_valuation("
+      ]
+    },
+    {
+      "path": "rust-backend/apps/snail-api/src/research_jobs.rs",
+      "bytes": 16248,
+      "sha256": "a5878bd0f96709256234eca6dfe2db8da2f8cd5d815798f79cab8fdad0260f00",
+      "lines": 405,
+      "declarations": [
+        "pub struct ResearchInput {",
+        "pub async fn submit(",
+        "pub async fn enqueue(pool: &sqlx::SqlitePool, raw: String) -> Result<String, ApiError> {",
+        "pub async fn list(State(s): State<AppState>, h: HeaderMap) -> Result<Json<Value>, ApiError> {",
+        "pub async fn detail(",
+        "pub async fn run_one(pool: &sqlx::SqlitePool) -> Result<bool, ApiError> {",
+        "pub async fn worker(pool: sqlx::SqlitePool) {",
+        "pub struct Activate {",
+        "pub async fn activate(",
+        "pub async fn rules(",
+        "async fn malformed_and_old_jobs_cannot_activate() {",
+        "pub struct Schedule {",
+        "pub async fn schedule(",
+        "pub async fn disable_schedule(",
+        "pub async fn schedule_tick(pool: &sqlx::SqlitePool) -> Result<(), ApiError> {"
+      ]
+    },
+    {
+      "path": "rust-backend/apps/snail-api/src/supervisor.rs",
+      "bytes": 11134,
+      "sha256": "8e8a97aeb4731ec0c71f75b34800c97adabbe02b2c630d3cea78845d5e4d3e4b",
+      "lines": 300,
+      "declarations": [
+        "pub async fn policy(tx: &mut Transaction<'_, Sqlite>) -> Result<Option<OperatingPolicy>, ApiError> {",
+        "pub async fn log(",
+        "pub async fn configure(",
+        "pub async fn enforce_losses(",
+        "pub async fn entry_capacity(",
+        "pub async fn scheduled_gap(",
+        "pub struct Recovery {",
+        "pub async fn recover(",
+        "pub async fn status(State(s): State<AppState>, h: HeaderMap) -> Result<Json<Value>, ApiError> {",
+        "async fn durable_loss_anchor() {"
+      ]
+    },
+    {
+      "path": "rust-backend/apps/snail-api/src/telemetry.rs",
+      "bytes": 18676,
+      "sha256": "d2084a7e481dbfce4b5977ae09a864a2d33a53d040be1a3aeced07d9169292a0",
+      "lines": 465,
+      "declarations": [
+        "fn now_ms() -> i64 {",
+        "pub(crate) fn bridge_auth(headers: &HeaderMap, state: &AppState) -> Result<(), ApiError> {",
+        "fn valid_symbol(s: &str) -> bool {",
+        "fn finite_positive(x: f64) -> bool {",
+        "pub struct QuoteTick {",
+        "fn validate(&self, t: i64, max_age: i64) -> Result<(), ApiError> {",
+        "pub async fn ingest_tick(",
+        "struct BrokerSymbol {",
+        "struct BrokerPosition {",
+        "pub struct BrokerSnapshot {",
+        "fn unknown_mode() -> String {",
+        "fn unknown_orders() -> i64 {",
+        "fn validate(&self, t: i64, max_age: i64) -> Result<(), ApiError> {",
+        "pub async fn ingest_account(",
+        "pub async fn broker_status(",
+        "pub async fn latest_broker_status(state: &AppState) -> Result<Value, ApiError> {",
+        "pub async fn broker_specs(",
+        "pub async fn broker_positions(",
+        "fn timestamped_quote_rejects_stale_and_future_data() {",
+        "fn inverted_quote_never_reaches_paper_engine() {"
+      ]
+    },
+    {
+      "path": "rust-backend/apps/snail-backtest/Cargo.toml",
+      "bytes": 316,
+      "sha256": "1e7d6f868a9cb523c17ed59a7e1d4cd4090ee39b4262f189396c6f293f49e39f",
+      "lines": 17
+    },
+    {
+      "path": "rust-backend/apps/snail-backtest/src/main.rs",
+      "bytes": 1634,
+      "sha256": "b96807c5aadd27255df05d4f7d872a42108609b9d46edff1da150f9310a05af7",
+      "lines": 43,
+      "declarations": [
+        "fn main() -> Result<(), Box<dyn std::error::Error>> {"
+      ]
+    },
+    {
+      "path": "rust-backend/apps/snail-backtest/src/research_main.rs",
+      "bytes": 1028,
+      "sha256": "baa33f6e98e11d90d66f53359b9cc6eeeb5d1b4bd4c37220091be807b9daa60a",
+      "lines": 27,
+      "declarations": [
+        "fn main() -> Result<(), Box<dyn std::error::Error>> {"
+      ]
+    },
+    {
+      "path": "rust-backend/crates/snail-core/Cargo.toml",
+      "bytes": 235,
+      "sha256": "2e4b58cce30c501aec963680da00d2b2ff97e1354d9fc142923a28e482810224",
+      "lines": 13
+    },
+    {
+      "path": "rust-backend/crates/snail-core/build.rs",
+      "bytes": 1584,
+      "sha256": "2005bfcef23b72306af3e702bcbf62aabb92c6d5a95f975aa52cdda2eb12de45",
+      "lines": 50,
+      "declarations": [
+        "fn files(p: &Path, out: &mut Vec<PathBuf>) {",
+        "fn main() {"
+      ]
+    },
+    {
+      "path": "rust-backend/crates/snail-core/src/backtest.rs",
+      "bytes": 20903,
+      "sha256": "1da1735e25f70347701a9e42c91983e3110ad36d4778944e65271609b36dd9ad",
+      "lines": 572,
+      "declarations": [
+        "pub struct ReplayConfig {",
+        "pub struct ClosedTrade {",
+        "pub struct EquityPoint {",
+        "pub struct ReplayReport {",
+        "struct Pending {",
+        "struct Position {",
+        "pub fn policy(&self) -> Result<ExecutionPolicy, String> {",
+        "fn valuation(",
+        "fn close_trade(",
+        "pub fn replay(bars: &[Candle], cfg: &ReplayConfig) -> Result<ReplayReport, String> {",
+        "fn cfg() -> ReplayConfig {",
+        "fn bar() -> Candle {",
+        "fn refuses_duplicate_and_unknown_cost_data() {",
+        "fn quote_latency_cannot_masquerade_as_ohlc_accuracy() {",
+        "fn future_mark_cannot_size_portfolio() {",
+        "fn floating_loss_counts_before_close() {"
+      ]
+    },
+    {
+      "path": "rust-backend/crates/snail-core/src/causality.rs",
+      "bytes": 5305,
+      "sha256": "e492ab1622c0c925acea9dd5b5a4a432ddf418d23cae50adfbf5deb7c1d33758",
+      "lines": 132,
+      "declarations": [
+        "pub struct CausalityReport {",
+        "fn compare(full: &ReplayReport, part: &ReplayReport, cutoff: i64) -> Result<bool, String> {",
+        "pub fn audit(bars: &[Candle], cfg: &ReplayConfig) -> Result<CausalityReport, String> {",
+        "fn fixture() -> (Vec<Candle>, ReplayConfig) {",
+        "fn prefix_audit_compares_real_trades_and_equity() {",
+        "fn comparator_detects_changed_past_equity() {",
+        "fn short_history_is_not_a_pass() {"
+      ]
+    },
+    {
+      "path": "rust-backend/crates/snail-core/src/execution.rs",
+      "bytes": 7978,
+      "sha256": "d3724ec95ec8dc5c0282ef40459be879a2a0334e9123b7dbebb366f5fae07aa4",
+      "lines": 251,
+      "declarations": [
+        "pub struct ExecutionPolicy {",
+        "fn default() -> Self {",
+        "pub fn valid(&self) -> bool {",
+        "pub fn fees(&self, lots: f64, elapsed_ms: i64) -> f64 {",
+        "pub fn direction(side: Side) -> f64 {",
+        "pub fn entry_price(",
+        "pub fn exit_price(",
+        "pub fn levels(",
+        "pub fn net_pnl(",
+        "pub fn risk_with_costs(",
+        "pub fn quote_exit(side: Side, stop: f64, target: f64, bid: f64, ask: f64) -> Option<&'static str> {",
+        "pub fn bar_exit(",
+        "fn spec() -> SymbolSpec {",
+        "fn commission_is_in_the_risk_budget() {",
+        "fn cash_loss_is_never_clipped_and_spread_paid_once() {",
+        "fn opening_target_precedes_later_low() {"
+      ]
+    },
+    {
+      "path": "rust-backend/crates/snail-core/src/feed.rs",
+      "bytes": 5317,
+      "sha256": "adfa17bc1e614aceec937b1b26078056a4fa7624119262a267c836219cfa743e",
+      "lines": 164,
+      "declarations": [
+        "pub enum FeedAdmission {",
+        "pub enum FeedError {",
+        "pub fn admit_live_candle(",
+        "pub fn admit_recovery_bar(",
+        "fn c() -> Candle {",
+        "fn admits_new_and_idempotent_retries() {",
+        "fn only_recovers_missing_bars_after_last_frozen_audit() {",
+        "fn rejects_future_unclosed_and_stale() {",
+        "fn late_identical_retry_can_be_checked_against_frozen_history() {",
+        "fn rejects_out_of_order_even_if_recent() {",
+        "fn refuses_invalid_policy_and_bad_ohlc() {"
+      ]
+    },
+    {
+      "path": "rust-backend/crates/snail-core/src/governance.rs",
+      "bytes": 4147,
+      "sha256": "9638c0e9fdf67c9a807f20ebfb56f0c2b6b30d46576a9a851584a51eb3f61cef",
+      "lines": 122,
+      "declarations": [
+        "pub struct TradingWindow {",
+        "pub struct Closure {",
+        "pub struct SymbolPolicy {",
+        "pub fn market_open(&self, t: i64) -> bool {",
+        "pub fn scheduled_gap(&self, from: i64, to: i64) -> bool {",
+        "pub struct OperatingPolicy {",
+        "pub fn valid(&self) -> bool {",
+        "pub fn period_starts(t: i64) -> (i64, i64) {",
+        "pub fn breach(&self, e: f64, d: f64, w: f64) -> bool {",
+        "fn weekend_and_closures() {",
+        "fn periods_use_utc_monday() {",
+        "fn floating_losses_count() {"
+      ]
+    },
+    {
+      "path": "rust-backend/crates/snail-core/src/indicators.rs",
+      "bytes": 5968,
+      "sha256": "2b4c74b6397dc96913208af1e871de31d08aa18b6eda899133e1841fc69d3dfc",
+      "lines": 196,
+      "declarations": [
+        "pub struct Features {",
+        "pub(crate) fn ema_last(values: &[f64], period: usize) -> Option<(f64, f64)> {",
+        "pub(crate) fn rsi_wilder(closes: &[f64], period: usize) -> Option<f64> {",
+        "pub(crate) fn atr_adx(bars: &[Candle], period: usize) -> Option<(f64, f64)> {",
+        "pub fn calculate_features(bars: &[Candle]) -> Option<Features> {",
+        "fn flat_prices_are_neutral_and_stable() {",
+        "fn missing_bar_causes_hold_by_missing_features() {"
+      ]
+    },
+    {
+      "path": "rust-backend/crates/snail-core/src/intelligence.rs",
+      "bytes": 21434,
+      "sha256": "c6a9687ec3c0901d0fa1f7af65fbb4d2b91b7aa7283714bd919d7c64f5cca923",
+      "lines": 651,
+      "declarations": [
+        "pub struct Feature {",
+        "fn put(out: &mut FeatureSet, name: &str, value: Option<f64>, unit: &str, family: &str) {",
+        "fn ratio(a: f64, b: f64) -> Option<f64> {",
+        "fn val(f: &FeatureSet, k: &str) -> f64 {",
+        "fn features(b: &[Candle], point: f64, seconds: i64) -> FeatureSet {",
+        "pub struct RegimeEvidence {",
+        "fn classify(f: Option<&FeatureSet>) -> RegimeEvidence {",
+        "pub struct StrategyEvidence {",
+        "pub struct ModelContext<'a> {",
+        "pub trait QuantModel {",
+        "fn id(&self) -> &'static str;",
+        "fn evaluate(&self, ctx: &ModelContext<'_>) -> StrategyEvidence;",
+        "pub struct BaselineModel;",
+        "fn id(&self) -> &'static str {",
+        "fn evaluate(&self, c: &ModelContext<'_>) -> StrategyEvidence {",
+        "pub struct BreakoutResearchModel;",
+        "fn id(&self) -> &'static str {",
+        "fn evaluate(&self, c: &ModelContext<'_>) -> StrategyEvidence {",
+        "pub struct AnalysisInput {",
+        "pub struct FeatureSnapshot {",
+        "pub fn evaluate(input: &AnalysisInput) -> Result<FeatureSnapshot, String> {",
+        "fn input(tf: Timeframe) -> AnalysisInput {",
+        "fn deterministic_replay_all_six_frames() {",
+        "fn future_and_late_observations_do_not_change_past() {",
+        "fn late_gap_repair_is_not_retroactive() {",
+        "fn same_millisecond_knowledge_sequence_excludes_late_fill() {",
+        "fn spread_missing_is_unknown_not_zero() {",
+        "fn channel_uses_prior_bars_and_pivot_waits_two_bars() {",
+        "fn baseline_is_exact_legacy_assessment() {",
+        "fn flat_series_is_finite_and_range() {",
+        "fn regime_requires_agreement_and_volatility_can_override() {"
+      ]
+    },
+    {
+      "path": "rust-backend/crates/snail-core/src/lib.rs",
+      "bytes": 688,
+      "sha256": "cfb02e2b8b55deb6809704bad6355b5c36c75327380ed960db032d30f42d20f0",
+      "lines": 24,
+      "declarations": []
+    },
+    {
+      "path": "rust-backend/crates/snail-core/src/market.rs",
+      "bytes": 2467,
+      "sha256": "eaf6d9c7ceb7dbbd225ce22ce467fcd4b553f1c0a11d54d6bb178b7c4486eb92",
+      "lines": 89,
+      "declarations": [
+        "pub struct Candle {",
+        "pub enum Side {",
+        "pub enum MarketError {",
+        "pub fn validate(&self) -> Result<(), MarketError> {",
+        "fn bad_candle_is_rejected() {"
+      ]
+    },
+    {
+      "path": "rust-backend/crates/snail-core/src/multidata.rs",
+      "bytes": 13022,
+      "sha256": "9b506ca45630274dc4f3c6bc97f7db103455ffce932a955ae24b8f835e6bf701",
+      "lines": 370,
+      "declarations": [
+        "pub enum Timeframe {",
+        "pub fn seconds(self) -> i64 {",
+        "pub fn name(self) -> &'static str {",
+        "pub struct FrameContract {",
+        "pub fn floor(&self, t: i64) -> i64 {",
+        "pub fn latest_closed(&self, as_of_ms: i64) -> i64 {",
+        "pub struct MarketContract {",
+        "fn valid_name(s: &str) -> bool {",
+        "fn valid_broker_symbol(s: &str) -> bool {",
+        "pub fn expects(&self, open: i64, seconds: i64) -> bool {",
+        "pub fn expected_tail(&self, f: &FrameContract, as_of_ms: i64, count: usize) -> Vec<i64> {",
+        "pub fn validate_bar(&self, f: &FrameContract, b: &Candle, now_ms: i64) -> Result<(), String> {",
+        "pub struct DataConfig {",
+        "pub fn validate(&self) -> Result<(), String> {",
+        "pub fn lane(&self, symbol: &str, tf: Timeframe) -> Option<(&MarketContract, &FrameContract)> {",
+        "pub struct ObservedCandle {",
+        "pub fn market(tf: Timeframe) -> MarketContract {",
+        "pub fn bars(tf: Timeframe, count: usize) -> Vec<ObservedCandle> {",
+        "fn extreme_untrusted_timestamps_and_alignment_do_not_panic() {",
+        "fn all_six_contracts_exclude_forming_bar() {",
+        "fn weekend_and_holidays_are_not_fabricated_gaps() {",
+        "fn daily_partial_session_and_alignment() {",
+        "fn broker_alias_supports_spaces_without_weakening_canonical_identity() {",
+        "fn config_rejects_duplicate_and_unknown_timeframes() {"
+      ]
+    },
+    {
+      "path": "rust-backend/crates/snail-core/src/orders.rs",
+      "bytes": 4813,
+      "sha256": "56c00173dfa4020f29bd095e910beedc25874ecfe9834f574aa5ea920d0004cc",
+      "lines": 168,
+      "declarations": [
+        "pub struct Deal {",
+        "pub struct Reconciliation {",
+        "pub fn reconcile(",
+        "fn deal(t: &str, e: &str, v: f64) -> Deal {",
+        "fn ack_is_not_fill() {",
+        "fn partial_close_and_replay() {",
+        "fn unsupported_evidence_fails() {"
+      ]
+    },
+    {
+      "path": "rust-backend/crates/snail-core/src/research.rs",
+      "bytes": 10573,
+      "sha256": "b3c2eee4c9808f38fa12b40cb4ed8c001f622fd42e4c71742287e37977c08f84",
+      "lines": 289,
+      "declarations": [
+        "pub enum DatasetKind {",
+        "pub struct ResearchPlan {",
+        "pub struct Score {",
+        "pub struct Fold {",
+        "pub struct ResearchReport {",
+        "fn window(",
+        "fn select(",
+        "pub fn lower_mean_r(trades: &[ClosedTrade]) -> (usize, Option<f64>) {",
+        "pub fn evaluate(bars: &[Candle], p: &ResearchPlan) -> Result<ResearchReport, String> {",
+        "fn empty_returns_have_no_edge() {",
+        "fn holdout_does_not_change_selection() {"
+      ]
+    },
+    {
+      "path": "rust-backend/crates/snail-core/src/risk.rs",
+      "bytes": 7458,
+      "sha256": "6af3ef1f77fdba6e5dd0701a8388e0460162312beaae3a9b82f8853460236001",
+      "lines": 227,
+      "declarations": [
+        "pub struct SymbolSpec {",
+        "pub struct AccountSnapshot {",
+        "pub struct OrderProposal {",
+        "pub struct RiskResult {",
+        "fn reject(reason: &str) -> Self {",
+        "pub fn check_risk(",
+        "fn example() -> (OrderProposal, SymbolSpec, AccountSnapshot) {",
+        "fn ten_dollars_rejects_min_lot_instead_of_forcing_it() {",
+        "fn unknown_broker_snapshot_rejects() {",
+        "fn approved_risk_stays_within_budget() {",
+        "fn wrong_sided_stop_rejects() {"
+      ]
+    },
+    {
+      "path": "rust-backend/crates/snail-core/src/strategy.rs",
+      "bytes": 5168,
+      "sha256": "6d13f4dc176bd491ccfb17648767fa5eedaa8ae6fec22c97563a11f337d2656e",
+      "lines": 157,
+      "declarations": [
+        "pub struct StrategyRules {",
+        "fn default() -> Self {",
+        "pub fn valid(&self) -> bool {",
+        "pub struct Assessment {",
+        "pub fn assess(bars: &[Candle], rules: &StrategyRules) -> Assessment {",
+        "fn no_candles_means_hold() {",
+        "fn invalid_rules_fail_closed() {"
+      ]
+    },
+    {
+      "path": "rust-backend/examples/README.md",
+      "bytes": 1204,
+      "sha256": "0fb51dd8c8d8fa999909bde75dd1eec7316d9cace3923c46119e190173437365",
+      "lines": 22
+    },
+    {
+      "path": "rust-backend/examples/market_data.example.json",
+      "bytes": 1558,
+      "sha256": "a73055cc0d83c652f682e55c922f2a6edf70694b1ff2ed67af989c21828536d0"
+    },
+    {
+      "path": "rust-backend/examples/operating_policy.example.json",
+      "bytes": 204,
+      "sha256": "ff08416033949c4bcadd71d7f046aee27381debe4e0340a2b6390d56f77b0e77"
+    },
+    {
+      "path": "rust-backend/examples/replay_config.example.json",
+      "bytes": 523,
+      "sha256": "90463009d66c3aa9982e1e73132edb4f69b23c249086441c713cd90ea4c30106"
+    },
+    {
+      "path": "rust-backend/examples/research_plan.example.json",
+      "bytes": 925,
+      "sha256": "24c5a1bd7e3f9ed9ced8ebb89945ea6a6838aec0bafdc58f007deef6e2d1ec32"
+    },
+    {
+      "path": "rust-backend/examples/synthetic_m1_smoke.ndjson",
+      "bytes": 15152,
+      "sha256": "5eb0987f225394b564aaf685b3e571a80f8c300748509d0308e080d22b55b0da"
+    },
+    {
+      "path": "rust-backend/rust-toolchain.toml",
+      "bytes": 86,
+      "sha256": "d13306be0ecda81ce779baa290ffb417380d525928477f16200884b5169cca33",
+      "lines": 4
+    },
+    {
+      "path": "tests/test_demo_adapter.py",
+      "bytes": 5829,
+      "sha256": "69aa1eac7f5562f2ad45c1c10a52470c4dc2473779fab66cf3ab0d159fb1a8d4",
+      "lines": 103,
+      "declarations": [
+        "class AdapterFaultTests(unittest.TestCase):",
+        "def test_lost_send_response_is_not_retried(self):",
+        "def send(_):",
+        "def test_preflight_never_sends(self):",
+        "def test_reserved_before_send(self):",
+        "def send(_):",
+        "def test_real_account_refused(self):",
+        "def test_execution_disabled(self):",
+        "def test_network_scope(self):",
+        "def test_journal_excludes_second_process_handle(self):",
+        "class RequestGuardTests(unittest.TestCase):",
+        "def fixture(self):",
+        "def test_native_protection_and_fok(self):",
+        "def test_adverse_price_and_stale_tick_rejected(self):",
+        "def test_market_execution_and_repricing_rejected(self):",
+        "def test_missing_profit_calculation_fails_closed(self):"
+      ]
+    },
+    {
+      "path": "tests/test_forward_contract_smoke.py",
+      "bytes": 5015,
+      "sha256": "c9244f41181832c7f2f84db33afac385ad088836aa1a19cabae82abaeba1f3b2",
+      "lines": 76,
+      "declarations": [
+        "class ForwardDataContracts(unittest.TestCase):",
+        "def setUp(self):",
+        "def tearDown(self):",
+        "def test_forward_paper_is_not_enabled_by_migration(self):",
+        "def test_sql_does_not_allow_fake_account_identity_without_source(self):",
+        "def test_repeated_tick_and_position_identity_cannot_duplicate(self):",
+        "def test_atomic_forward_quote_paper_transition_rollback(self):",
+        "def test_forward_trade_schema_records_quote_exit(self):",
+        "def test_bridge_files_are_receive_only(self):",
+        "def test_api_contains_separate_read_only_routes(self):"
+      ]
+    },
+    {
+      "path": "tests/test_market_sync.py",
+      "bytes": 3911,
+      "sha256": "3c3db678bca4808ddf17dba7dfb82a2061391f71285a7ab66fe8cd07bd202e0d",
+      "lines": 56,
+      "declarations": [
+        "def fixture():",
+        "class MarketSyncTests(unittest.TestCase):",
+        "def test_utc_range_alias_and_closed_candle(self):",
+        "def fetch(*args):calls.append(args);return [dict(rate,time=180),rate]",
+        "def test_missing_history_is_error_not_empty_success(self):",
+        "def test_wrong_point_size_is_rejected(self):",
+        "def test_wrong_terminal_identity(self):",
+        "def test_partial_and_empty_ranges_are_reported_for_server_gap_recovery(self):",
+        "def test_tail_is_attempted_after_history_failure(self):",
+        "def fetch(_sym,_tf,start,_end):",
+        "def test_remote_plaintext_or_url_secrets_are_rejected(self):",
+        "def test_no_order_api_in_worker(self):"
+      ]
+    },
+    {
+      "path": "tests/test_recovery.py",
+      "bytes": 2290,
+      "sha256": "0cfc08cd304bbd406bb2cd071308dc946bf04967e6da25f209bfead9d2a9aa4b",
+      "lines": 33,
+      "declarations": [
+        "class RecoveryTests(unittest.TestCase):",
+        "def test_committed_wal_preserved_and_restore_paused(self):",
+        "def test_non_snail_database_rejected(self):"
+      ]
+    },
+    {
+      "path": "tests/test_sqlite_contract_smoke.py",
+      "bytes": 3831,
+      "sha256": "56fb3474ce8a30a6df66da892606ad6df4cd7ad0626f99ebe15a164bc2a6e53f",
+      "lines": 90,
+      "declarations": [
+        "class SQLiteContracts(unittest.TestCase):",
+        "def setUp(self):",
+        "def tearDown(self):",
+        "def candle(self, timestamp):",
+        "def audit(self, timestamp, key):",
+        "def test_uniqueness(self):",
+        "def test_atomic_failure_rolls_back_candle(self):",
+        "def test_no_missing_market_table_or_audit_table(self):",
+        "class PaperContracts(unittest.TestCase):",
+        "def setUp(self):",
+        "def tearDown(self):",
+        "def test_paper_disabled_by_default_requires_setup(self):",
+        "def test_duplicate_paper_intent_is_blocked(self):",
+        "def test_paper_account_cannot_disable_halt_by_invalid_state(self):"
+      ]
+    },
+    {
+      "path": "tools/check.ps1",
+      "bytes": 631,
+      "sha256": "78c87d4ace69f0e7d4796999e6bfe300d26fbeb5872a821430a51641d0f07725"
+    },
+    {
+      "path": "tools/check.sh",
+      "bytes": 392,
+      "sha256": "f34dd546d2536c5ad43858839c18ddca25fe6eec37752df03516e8b82f54889b"
+    },
+    {
+      "path": "tools/database.py",
+      "bytes": 3977,
+      "sha256": "e1cc40a67c266841979fade079a9705b6fb39be478ed559f000b19b0e3c06939",
+      "lines": 76,
+      "declarations": [
+        "def verify(db):",
+        "def transfer(source, destination, restore=False):",
+        "def main():"
+      ]
+    },
+    {
+      "path": "tools/http_smoke.py",
+      "bytes": 10702,
+      "sha256": "477afe7bc235370406023588e287c50f49b50f1cb832a6d776b8d01dfeb5695c",
+      "lines": 152,
+      "declarations": [
+        "def main():",
+        "def call(path,body=None,auth=True,feed=False,expected=200):",
+        "def bar(ts):return {'symbol':'EURUSD','timeframe':'M1','timestamp':ts,'open':1.1,'high':1.101,'low':1.099,'close':1.1,'tick_volume':100,'spread_points':10}",
+        "def check(ok,label):"
+      ]
+    },
+    {
+      "path": "tools/intelligence_http_checks.py",
+      "bytes": 8707,
+      "sha256": "20d1d5ede043382545fc4ea67fb048d26e38bf6a08a2fd80efbc064d35adf06e",
+      "lines": 107,
+      "declarations": [
+        "def run(call, db_path):",
+        "def check(condition, label):"
+      ]
+    },
+    {
+      "path": "tools/package_release.py",
+      "bytes": 4101,
+      "sha256": "ba93ee10bb6c7a2a731387cb4a58c0819836591304f080f9626da5a655223786",
+      "lines": 84,
+      "declarations": [
+        "def sources(root):",
+        "def main():"
+      ]
+    },
+    {
+      "path": "tools/package_versions.py",
+      "bytes": 1360,
+      "sha256": "077978d7008459b96a9297697629797efbf6b8515cd14715195f8375fd49d7bf",
+      "lines": 19,
+      "declarations": []
+    },
+    {
+      "path": "tools/release_version.py",
+      "bytes": 659,
+      "sha256": "97a48c8e8b8c7aecc200f77cc24c8d6c328dc46806c079f6be09cd3ea62e68da",
+      "lines": 14,
+      "declarations": []
+    },
+    {
+      "path": "validation/recovered-npm-install.txt",
+      "bytes": 334,
+      "sha256": "1f197dc1d729737e2f6fca1f13689cf035e2d937abe63eafe1810368a14398dc"
+    },
+    {
+      "path": "validation/v05-build.txt",
+      "bytes": 296,
+      "sha256": "1fd09da66adbf8ee4b893a19780343d7e09ba43ae5034ca74ce12898e2038f4a"
+    },
+    {
+      "path": "validation/v05-clippy.txt",
+      "bytes": 407,
+      "sha256": "bb199b1f26245f02de288d25806b23d33b89fa2ae4d1b986977ee2dc737fb833"
+    },
+    {
+      "path": "validation/v05-frontend.txt",
+      "bytes": 623,
+      "sha256": "88cf3d3857c646479d46b1d2fedf5753d1327722ba0256cb3035d49c517fd6ee"
+    },
+    {
+      "path": "validation/v05-rust.txt",
+      "bytes": 3833,
+      "sha256": "d624a34004eb5569a399d8e8eff539db8411d0c2ce3eb9ac1bb7052335574fd0"
+    },
+    {
+      "path": "validation/v05-sqlite.txt",
+      "bytes": 1976,
+      "sha256": "79234d53b11131b8571b3a8de1153ec10fb448fe338355abae2740ef6135a5f6"
+    },
+    {
+      "path": "validation/v06-rust.txt",
+      "bytes": 16166,
+      "sha256": "cd66de889b4775514219186bbcc0c7456a30b4ef4d52cbb639b392db3ddf1279"
+    },
+    {
+      "path": "validation/v07-rust.txt",
+      "bytes": 4509,
+      "sha256": "17b38e78acbc68402128f29cfba444b9938485f164a08d1c05f58dbf8efc586c"
+    },
+    {
+      "path": "validation/v08-python.txt",
+      "bytes": 2701,
+      "sha256": "f3db97571108948e9760f302ed5dd0115872239ffea9d7476885fb355b238cbb"
+    },
+    {
+      "path": "validation/v08-rust.txt",
+      "bytes": 5357,
+      "sha256": "fa6b0bfe3b71318648009f130600c4d8dba2b680d8a6b282b8a8e8f30396e92c"
+    },
+    {
+      "path": "validation/v09-clippy.txt",
+      "bytes": 407,
+      "sha256": "c3207f12e2761adc1351e52ae94cc5e7c69150e911c18cd4a7cf33ed0d1541d0"
+    },
+    {
+      "path": "validation/v09-python.txt",
+      "bytes": 2937,
+      "sha256": "460c3f935685e2aac961164cacbee700cebf50383371fb195a8d323bcde1acd8"
+    },
+    {
+      "path": "validation/v09-rust.txt",
+      "bytes": 5068,
+      "sha256": "7ac0e841be1ad7c27dc452eb5b212a07621ee11fa616262ad06732a4fcb93ff4"
+    },
+    {
+      "path": "validation/v10-browser.txt",
+      "bytes": 208,
+      "sha256": "4a3821396e23c31467723cfdafeca5e15894f708c54ec58d22692d0bf944f241"
+    },
+    {
+      "path": "validation/v10-clippy.txt",
+      "bytes": 407,
+      "sha256": "9fc03a138424bc301fe6fb1918dc67b3b2519b4dc0fe217bc3babe02bf7849f5"
+    },
+    {
+      "path": "validation/v10-fmt.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "validation/v10-frontend-build.txt",
+      "bytes": 489,
+      "sha256": "0d0344d2047fa41f89e09574d4c55e9e09693027da9ff003c58025545073ed19"
+    },
+    {
+      "path": "validation/v10-frontend-lint.txt",
+      "bytes": 134,
+      "sha256": "c7d4bacab1d0552e28edf3cd858924161e060aa104c7df70692847ada384f333"
+    },
+    {
+      "path": "validation/v10-http.txt",
+      "bytes": 642,
+      "sha256": "f0bbe7673f4cd6a375a3c89301b18b0abd3843a1a679a69823f45d31e65b9204"
+    },
+    {
+      "path": "validation/v10-npm-install.txt",
+      "bytes": 126,
+      "sha256": "816e1d6d428e8b42c2ae755a37560d7e27fe7ec5fab4c9cd88ce99363faa6964"
+    },
+    {
+      "path": "validation/v10-python.txt",
+      "bytes": 3445,
+      "sha256": "bdb80f27803905d5018a786ca1cb9aa3b325d93c781465c6f82b6eb7dbd40eb4"
+    },
+    {
+      "path": "validation/v10-results.json",
+      "bytes": 643,
+      "sha256": "795de9123c714deac60426bee5659eb6252d870122532f840d918365477d0643"
+    },
+    {
+      "path": "validation/v10-rust-build.txt",
+      "bytes": 297,
+      "sha256": "cc29cd601be34d3e08995db717e744dfd3b2778a937eeb0b95b5f30c390a2af8"
+    },
+    {
+      "path": "validation/v10-rust.txt",
+      "bytes": 5150,
+      "sha256": "c4a84eb58583ef9bfbb4d6152dcb9bb79d37c9f7fe7ed70b3ec229f60dd91a98"
+    },
+    {
+      "path": "validation/v101-clippy.txt",
+      "bytes": 434,
+      "sha256": "53e967030273da5dfee4c3cf74659e2f457864e20ed28273b5042f6658a73159"
+    },
+    {
+      "path": "validation/v101-fmt.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "validation/v101-frontend-build.txt",
+      "bytes": 489,
+      "sha256": "587ddb3ec3f3b481ff123b560aed45742c25f595ff714144061f96565e539b30"
+    },
+    {
+      "path": "validation/v101-frontend-dependencies.txt",
+      "bytes": 247,
+      "sha256": "20b16ef9364d39b54d4bf6b21ea2d7d77e15f053241dfe7c4a7a03609699ad3b"
+    },
+    {
+      "path": "validation/v101-frontend-lint.txt",
+      "bytes": 134,
+      "sha256": "5247de43ddd646ca35b2ff5ddf959512cfb3f370326d64b6b77657481f423d8a"
+    },
+    {
+      "path": "validation/v101-http.txt",
+      "bytes": 920,
+      "sha256": "ffcff7d66ea100a98ff6402e5b3fbc2022a87eaab1ede8ef170805a1052a4117"
+    },
+    {
+      "path": "validation/v101-python.txt",
+      "bytes": 3445,
+      "sha256": "67d94b20ada8ded3c971b091a52cf8931cbb8219eceba3c2de289b1a61db0876"
+    },
+    {
+      "path": "validation/v101-results.json",
+      "bytes": 1557,
+      "sha256": "89b744fc9d77751e7a66126f1ab5d2d49fcb29a4547f2cb59b3245063d48ce3e"
+    },
+    {
+      "path": "validation/v101-rust-build.txt",
+      "bytes": 314,
+      "sha256": "d4cdbf8dc42d4dfb4218c6211492f7c1a3060c3e918872b355ffea6bdcfee4fe"
+    },
+    {
+      "path": "validation/v101-rust.txt",
+      "bytes": 5853,
+      "sha256": "a1f5a6864815495f017a321ee381bd72d46f5fed75fae9486fe54ad5a22568e2"
+    },
+    {
+      "path": "validation/v11-baseline-preservation.json",
+      "bytes": 864,
+      "sha256": "bed2aa2e658c38c2f06718d84ae17fc04921ce560cb4811373c10ea345306a52"
+    },
+    {
+      "path": "validation/v11-browser.txt",
+      "bytes": 584,
+      "sha256": "52cda18b21155b078b80efd84c45f0339018352203d5079573384b1eaacb1440"
+    },
+    {
+      "path": "validation/v11-clippy.txt",
+      "bytes": 419,
+      "sha256": "d2f0253eefed8a228e98ac46fac4c12364636232972046378141ff7453c0f813"
+    },
+    {
+      "path": "validation/v11-fmt.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "validation/v11-frontend-build.txt",
+      "bytes": 489,
+      "sha256": "5afdf5e5c297cc72f6ffc7211e90a9c5eaa09d0285cfd19c91718a75a4f959b7"
+    },
+    {
+      "path": "validation/v11-frontend-dependencies.json",
+      "bytes": 187,
+      "sha256": "33cc2f8751ed803e3c79c14c808549936307e12b16dfa4193128eda33a63c959"
+    },
+    {
+      "path": "validation/v11-frontend-lint.txt",
+      "bytes": 134,
+      "sha256": "617ae25a5d64879cc83831406812aa929aa8ad07834035966c64f1cc0a3c0da0"
+    },
+    {
+      "path": "validation/v11-http.txt",
+      "bytes": 2341,
+      "sha256": "61d2ba25628be6d5f4f0dd8422b018bb163c10d2ce1ab985886188fa43ed39ad"
+    },
+    {
+      "path": "validation/v11-python.txt",
+      "bytes": 4461,
+      "sha256": "1986297ec30c84ceeef4a8c3af3bc3e8055f898f845a4bcfefbb29521be82742"
+    },
+    {
+      "path": "validation/v11-results.json",
+      "bytes": 815,
+      "sha256": "f13c442b7c9c6adfd4bd91155fc982a9fe2a240befb5200b66b9c606c79c6756"
+    },
+    {
+      "path": "validation/v11-rust-build.txt",
+      "bytes": 304,
+      "sha256": "cf69cf2d904575c1a1568562565e227e04dfa41d8ae7b9af780f79a9624f3f55"
+    },
+    {
+      "path": "validation/v11-rust.txt",
+      "bytes": 7049,
+      "sha256": "42e23ef1852c4278203beaa3c5517b6b43eeb8ca822a0cbca87eada4c97e5b74"
+    }
+  ]
+}

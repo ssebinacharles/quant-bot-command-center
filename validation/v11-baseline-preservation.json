@@ -1,0 +1,12 @@
+{
+  "prior_version": "1.0.1",
+  "unchanged_modules": {
+    "rust-backend/crates/snail-core/src/strategy.rs": "6d13f4dc176bd491ccfb17648767fa5eedaa8ae6fec22c97563a11f337d2656e",
+    "rust-backend/crates/snail-core/src/market.rs": "eaf6d9c7ceb7dbbd225ce22ce467fcd4b553f1c0a11d54d6bb178b7c4486eb92",
+    "rust-backend/crates/snail-core/src/risk.rs": "6af3ef1f77fdba6e5dd0701a8388e0460162312beaae3a9b82f8853460236001",
+    "rust-backend/apps/snail-api/src/autonomy.rs": "5d300e004bcef1fd7dbd36deee68130e72221a46dd118ec0ab1e2574a6124e18",
+    "rust-backend/apps/snail-api/src/broker.rs": "cad67b5e12f318c66ac6c9fc8cfb626f715778caafe4ebda8d22163d944ab0d9"
+  },
+  "indicator_changes": "Only primitive helper visibility changed; formulas preserved. New evaluators are separate.",
+  "serialization_change": "JSON parsing enables float_roundtrip for frozen-input replay."
+}

@@ -1,0 +1,9 @@
+   Compiling snail-core v1.2.0 (/workspace/work/snail-ai/current/rust-backend/crates/snail-core)
+    Checking snail-api v1.2.0 (/workspace/work/snail-ai/current/rust-backend/apps/snail-api)
+error: couldn't create a temp dir: No space left on device (os error 28) at path "/workspace/work/snail-ai/current/rust-backend/target/debug/deps/rmetaGs1MPN"
+
+error: could not compile `snail-api` (bin "snail-api") due to 1 previous error
+warning: build failed, waiting for other jobs to finish...
+error: couldn't create a temp dir: No space left on device (os error 28) at path "/workspace/work/snail-ai/current/rust-backend/target/debug/deps/rmeta51Tpv0"
+
+error: could not compile `snail-api` (bin "snail-api" test) due to 1 previous error

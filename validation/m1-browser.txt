@@ -1,0 +1,4 @@
+PASS: real login and six-frame capture display required-gap abstention
+PASS: late repair, current aligned capture and exact replay use actual backend records
+PASS: alignment history, per-feature readiness and mobile viewport without page overflow
+BROWSER_SMOKE_PASSED — synthetic fixture database only; no broker connection

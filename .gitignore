@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+**/target/
+**/node_modules/
+**/dist/
+**/*.db
+**/*.db-shm
+**/*.db-wal
+**/__pycache__/
+
+**/*.sqlite3
+**/*.sqlite3-*
+**/*.writer.lock
+**/*.lock.lock
+broker-adapter/config.json

@@ -1,0 +1,13 @@
+{
+  "api_url": "http://127.0.0.1:3000",
+  "terminal_path": "C:\\Program Files\\MetaTrader 5\\terminal64.exe",
+  "account_login": "REPLACE_WITH_DEMO_LOGIN",
+  "server": "REPLACE_WITH_DEMO_SERVER",
+  "currency": "USD",
+  "executor_id": "mt5-demo-1",
+  "symbols": ["EURUSD"],
+  "max_risk_percent": 0.25,
+  "execute_demo": false,
+  "engine_hash": "COPY_FROM_AUTHENTICATED_SYSTEM_STATUS_AFTER_BUILD",
+  "journal_path": "snail-demo-journal.sqlite3"
+}

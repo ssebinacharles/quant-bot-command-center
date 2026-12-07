@@ -1,0 +1,3 @@
+CREATE TABLE research_jobs(id TEXT PRIMARY KEY,created_at_ms INTEGER NOT NULL,updated_at_ms INTEGER NOT NULL,engine_hash TEXT NOT NULL,input_sha256 TEXT NOT NULL,input_json TEXT NOT NULL,status TEXT NOT NULL CHECK(status IN ('QUEUED','RUNNING','COMPLETE','FAILED')),report_json TEXT,error TEXT);
+CREATE TABLE active_research_policy(id INTEGER PRIMARY KEY CHECK(id=1),job_id TEXT NOT NULL REFERENCES research_jobs(id),rules_json TEXT NOT NULL,engine_hash TEXT NOT NULL,activated_at_ms INTEGER NOT NULL,reason TEXT NOT NULL);
+CREATE TABLE policy_activations(id INTEGER PRIMARY KEY AUTOINCREMENT,job_id TEXT NOT NULL,created_at_ms INTEGER NOT NULL,reason TEXT NOT NULL,prior_job_id TEXT);

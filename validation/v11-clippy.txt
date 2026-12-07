@@ -1,0 +1,4 @@
+   Compiling snail-core v1.1.0 (/workspace/scratch/a52134dc4fe9/v11-build/snail-ai/rust-backend/crates/snail-core)
+    Checking snail-api v1.1.0 (/workspace/scratch/a52134dc4fe9/v11-build/snail-ai/rust-backend/apps/snail-api)
+    Checking snail-backtest v1.1.0 (/workspace/scratch/a52134dc4fe9/v11-build/snail-ai/rust-backend/apps/snail-backtest)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.75s

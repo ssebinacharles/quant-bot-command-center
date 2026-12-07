@@ -1,0 +1,67 @@
+{
+  "software_version": "1.0.1",
+  "specification_version": "2.1",
+  "verified_on_utc": "2026-11-12",
+  "fixtures": "synthetic or mocked; no broker calls",
+  "checks": {
+    "rust_tests": {
+      "status": "passed",
+      "count": 63,
+      "api": 30,
+      "core": 33,
+      "evidence": "v101-rust.txt"
+    },
+    "python_tests": {
+      "status": "passed",
+      "count": 26,
+      "evidence": "v101-python.txt"
+    },
+    "http_checks": {
+      "status": "passed",
+      "count": 19,
+      "evidence": "v101-http.txt"
+    },
+    "format": {
+      "status": "passed",
+      "evidence": "v101-fmt.txt"
+    },
+    "clippy": {
+      "status": "passed",
+      "warnings_denied": true,
+      "evidence": "v101-clippy.txt"
+    },
+    "rust_build": {
+      "status": "passed",
+      "profile": "debug",
+      "platform": "Linux",
+      "evidence": "v101-rust-build.txt"
+    },
+    "frontend_lint": {
+      "status": "passed",
+      "evidence": "v101-frontend-lint.txt"
+    },
+    "frontend_build": {
+      "status": "passed",
+      "evidence": "v101-frontend-build.txt"
+    },
+    "frontend_clean_install": {
+      "status": "not_repeated",
+      "note": "Reused tree with all 159 nonoptional package versions matched to lockfile"
+    },
+    "windows_mt5_acceptance": {
+      "status": "not_verified"
+    },
+    "browser_acceptance": {
+      "status": "not_run"
+    },
+    "unattended_soak": {
+      "status": "not_verified"
+    },
+    "profitability": {
+      "status": "not_established"
+    },
+    "live_execution": {
+      "status": "unavailable"
+    }
+  }
+}

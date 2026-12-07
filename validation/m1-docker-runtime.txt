@@ -1,0 +1,6 @@
+PASS: non-root nginx serves built React and proxies actual API health
+PASS: restrictive source permissions do not hide copied public assets
+PASS: release API authenticates through nginx and keeps funded execution unavailable
+PASS: container applies additive migration and persists/replays fail-closed aligned evidence
+PASS: native and container engine fingerprints include identical source and worker inputs
+DOCKER_SMOKE_PASSED — disposable fixture containers removed; no broker connection

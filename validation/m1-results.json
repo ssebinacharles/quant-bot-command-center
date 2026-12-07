@@ -1,0 +1,58 @@
+{
+  "version": "1.2.0",
+  "verified_at_utc": "2026-11-13T10:37:35.495756+00:00",
+  "completed_milestones": [
+    0,
+    1
+  ],
+  "pending_milestones": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "tests": {
+    "rust": {
+      "passed": 92,
+      "api": 30,
+      "core": 62
+    },
+    "python": {
+      "passed": 38
+    },
+    "compiled_http_named_checks": 53,
+    "browser_named_checks": 3,
+    "docker_runtime_named_checks": 5
+  },
+  "checks": {
+    "fmt": true,
+    "clippy_warnings_denied": true,
+    "locked_workspace_build": true,
+    "frontend_lint": true,
+    "frontend_build": true,
+    "clean_frontend_baseline_install": true,
+    "both_docker_images_built": true,
+    "docker_pair_auth_migration_replay": true,
+    "native_container_fingerprint_parity": true,
+    "existing_migrations_byte_identical": 12,
+    "safety_modules_byte_identical": 20,
+    "third_party_dependency_versions_changed": false
+  },
+  "engine_hash": "468f2eff3e603113b435cedc173f8b2a3bfe2c929c18e4f4cc1a2be07aae0123",
+  "original_archive_sha256": "6ef3b4f21ce7da6b385b714d4fa4ea0ee2a3273220691edbc1157263b8db3f33",
+  "fixtures": "Synthetic/mocked only; temporary fixture ledgers and containers",
+  "external_acceptance": {
+    "mt5_terminal": false,
+    "mql5_compilation": false,
+    "provider_calls": false,
+    "forward_soak": false,
+    "vps_deployment": false
+  },
+  "qualified_as_full_platform": false,
+  "funded_execution_available": false
+}

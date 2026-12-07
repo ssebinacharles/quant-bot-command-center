@@ -1,0 +1,38 @@
+{
+  "dataset_label": "REPLACE_WITH_SOURCE_DATE_RANGE",
+  "dataset_kind": "SYNTHETIC",
+  "candidates": [
+    {
+      "initial_equity": 1000.0,
+      "risk_percent": 0.25,
+      "max_open_risk_percent": 1.0,
+      "min_net_rr": 1.5,
+      "roundtrip_commission_per_lot": 7.0,
+      "rules": {
+        "version": "baseline-v1",
+        "min_quant_score": 80.0,
+        "max_spread_points": 80.0,
+        "min_adx": 25.0
+      },
+      "specs": [
+        {
+          "symbol": "EURUSD",
+          "point_size": 1e-05,
+          "tick_size": 1e-05,
+          "tick_value_per_lot": 1.0,
+          "min_lot": 0.01,
+          "max_lot": 100.0,
+          "lot_step": 0.01,
+          "margin_per_lot": 1500.0
+        }
+      ]
+    }
+  ],
+  "train_minutes": 14400,
+  "test_minutes": 2880,
+  "holdout_minutes": 43200,
+  "min_closed_trades": 100,
+  "min_independent_days": 20,
+  "max_drawdown_percent": 5,
+  "stress_cost_multiplier": 2
+}

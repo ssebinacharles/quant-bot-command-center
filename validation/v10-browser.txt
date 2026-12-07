@@ -1,0 +1,1 @@
+Browser visual verification: NOT VERIFIED. Playwright launch of /usr/bin/chromium failed before page navigation (browser process closed). Frontend build/lint are separate checks and do not certify rendering.

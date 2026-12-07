@@ -1,0 +1,19 @@
+{
+  "version": "1.0.0",
+  "validated_at_utc": "2026-11-12T09:17:33.895946+00:00",
+  "rust_tests_passed": 53,
+  "python_tests_passed": 26,
+  "http_assertions_passed": 14,
+  "rust_format": "PASS",
+  "rust_clippy_warnings_denied": "PASS",
+  "rust_build_locked": "PASS",
+  "frontend_clean_install": "PASS",
+  "frontend_lint": "PASS",
+  "frontend_production_build": "PASS",
+  "browser_rendering": "NOT_VERIFIED: Chromium process closed before navigation",
+  "windows_build": "NOT_VERIFIED",
+  "mt5_acceptance": "NOT_VERIFIED",
+  "docker_deployment": "NOT_VERIFIED",
+  "profitability": "NO_EMPIRICAL_EVIDENCE",
+  "live_execution_available": false
+}

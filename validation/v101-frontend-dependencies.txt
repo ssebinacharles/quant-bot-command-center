@@ -1,0 +1,3 @@
+Reused existing node_modules after comparing installed package.json versions to package-lock.json.
+Nonoptional packages matched: 159. Mismatches: 0.
+Clean npm ci was not repeated for this patch. Package version matching is not an integrity audit.
